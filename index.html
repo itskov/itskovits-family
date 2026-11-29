@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>משפחת איצקוביץ · גנאלוגיה | The Itskovits Family Genealogy</title>
+<meta name="description" content="The Itskovits family genealogy: the story of Yaakov and Betty and the generations before them, from Galați, Romania, to Be'er Ya'akov, Israel – with the original documents.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1e7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="משפחת איצקוביץ · The Itskovits Family">
+<meta property="og:title" content="משפחת איצקוביץ · גנאלוגיה | The Itskovits Family Genealogy">
+<meta property="og:description" content="הסיפור של יעקב ובטי והדורות שלפניהם – מגאלאץ שברומניה ועד באר יעקב, עם המסמכים המקוריים. The story of Yaakov and Betty and the generations before them, with the original documents.">
+<meta property="og:image" content="https://itskov.github.io/itskovits-family/assets/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://itskov.github.io/itskovits-family/">
+<meta property="og:locale" content="he_IL">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f6f1e7'/%3E%3Cpath d='M32 10v44M32 26c-8 0-14-5-14-12M32 26c8 0 14-5 14-12M32 40c-9 0-16-5-16-13M32 40c9 0 16-5 16-13' stroke='%238c4b2f' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip"></a>
+
+<header class="topbar" role="banner">
+  <div class="topbar-in">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8v48M32 25c-9 0-15-5-15-13M32 25c9 0 15-5 15-13M32 40c-10 0-17-5-17-14M32 40c10 0 17-5 17-14" /></svg>
+      <div>
+        <h1 class="brand-title" data-t="title"></h1>
+        <p class="brand-sub" data-t="subtitle"></p>
+      </div>
+    </div>
+    <div class="top-tools">
+      <div class="fs" role="group" data-t-aria="textSize">
+        <span class="fs-label" data-t="textSize" aria-hidden="true"></span>
+        <button type="button" class="fs-btn" data-fs="-1" data-t-aria="textSmaller"><span class="fs-a sm">A</span><span aria-hidden="true">−</span></button>
+        <button type="button" class="fs-btn" data-fs="1" data-t-aria="textLarger"><span class="fs-a lg">A</span><span aria-hidden="true">+</span></button>
+      </div>
+      <div class="lang" role="group" aria-label="Language / שפה">
+        <button type="button" class="lang-btn" data-lang="he" lang="he">עברית</button>
+        <button type="button" class="lang-btn" data-lang="en" lang="en">English</button>
+      </div>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" class="tab" data-view="timeline" aria-controls="view-timeline">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M5 7h9M5 12h13M5 17h7"/><circle cx="5" cy="7" r="1.6"/><circle cx="5" cy="12" r="1.6"/><circle cx="5" cy="17" r="1.6"/></svg>
+      <span data-t="tabTimeline"></span>
+    </button>
+    <button type="button" class="tab" data-view="tree" aria-controls="view-tree">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="4" rx="1"/><rect x="3" y="15" width="6" height="4" rx="1"/><rect x="15" y="15" width="6" height="4" rx="1"/><path d="M12 7v4M6 15v-4h12v4"/></svg>
+      <span data-t="tabTree"></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="intro" aria-labelledby="intro-h">
+    <div class="intro-text">
+      <h2 id="intro-h" data-t="introTitle"></h2>
+      <p data-t="introText"></p>
+    </div>
+    <ol class="howto" aria-label="How to use">
+      <li><span class="howto-n">1</span><span data-t="how1"></span></li>
+      <li><span class="howto-n">2</span><span data-t="how2"></span></li>
+      <li><span class="howto-n">3</span><span data-t="how3"></span></li>
+    </ol>
+    <div class="legend" aria-label="Certainty">
+      <p class="legend-h" data-t="legendTitle"></p>
+      <ul id="legend"></ul>
+    </div>
+  </section>
+
+  <section id="view-timeline" class="view" aria-labelledby="tl-h">
+    <h2 id="tl-h" class="view-h" data-t="tabTimeline"></h2>
+    <div class="tl-tools">
+      <div class="filters" role="group" id="filters"></div>
+      <nav class="era-nav" id="era-nav" aria-label="Eras"></nav>
+    </div>
+    <div id="timeline"></div>
+  </section>
+
+  <section id="view-tree" class="view" aria-labelledby="tree-h" hidden>
+    <h2 id="tree-h" class="view-h" data-t="tabTree"></h2>
+    <p class="tree-help" data-t="treeHelp"></p>
+    <div class="tree-tools" id="tree-tools">
+      <button type="button" class="tool" data-zoom="out" data-t-aria="zoomOut"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M16.5 16.5 21 21"/></svg></button>
+      <button type="button" class="tool" data-zoom="fit"><span data-t="fit"></span></button>
+      <button type="button" class="tool" data-zoom="in" data-t-aria="zoomIn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M11 8v6M16.5 16.5 21 21"/></svg></button>
+    </div>
+    <div class="tree-scroll" id="tree-scroll"><div class="tree-stage" id="tree-stage"></div></div>
+    <div class="tree-mobile" id="tree-mobile"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p data-t="footSources"></p>
+    <p data-t="footPhotos"></p>
+    <p class="foot-small" data-t="footNote"></p>
+  </div>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+    <div class="modal-head">
+      <div class="modal-kicker" id="modal-kicker"></div>
+      <div class="modal-actions">
+        <button type="button" class="close print-btn" data-print><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6h-3"/><rect x="7" y="14" width="10" height="7" rx="1"/></svg><span data-t="print"></span></button>
+        <button type="button" class="close" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span data-t="close"></span></button>
+      </div>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<div id="viewer" class="viewer" hidden role="dialog" aria-modal="true" aria-labelledby="viewer-title">
+  <div class="viewer-top">
+    <button type="button" class="vbtn" data-vnav="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span data-t="prevDoc"></span></button>
+    <div class="vzoom">
+      <button type="button" class="vbtn" data-vzoom="out" data-t-aria="zoomOut"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M16.5 16.5 21 21"/></svg></button>
+      <button type="button" class="vbtn" data-vzoom="fit"><span data-t="fit"></span></button>
+      <button type="button" class="vbtn" data-vzoom="in" data-t-aria="zoomIn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M11 8v6M16.5 16.5 21 21"/></svg></button>
+    </div>
+    <button type="button" class="vbtn" data-vnav="next"><span data-t="nextDoc"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button type="button" class="vbtn vclose" data-vclose><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span data-t="close"></span></button>
+  </div>
+  <div class="viewer-main">
+    <div class="viewer-stage" id="viewer-stage"><img id="viewer-img" alt="" draggable="false"></div>
+    <aside class="viewer-info" id="viewer-info"></aside>
+  </div>
+</div>
+
+<script src="assets/js/images.js"></script>
+<script src="assets/js/data-docs.js"></script>
+<script src="assets/js/data-people.js"></script>
+<script src="assets/js/data-events.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

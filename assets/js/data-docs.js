@@ -398,6 +398,12 @@ yv_avraham_pot: {kind:'testimony', date:'1991-05-19',
  why:{he:'זה המקור הראשון שמצאנו על גורלו של אברהם. רשומות הצבא הסובייטי מדייקות אותו: הקשר איתו אבד כבר ב-1941, והוא נרשם „נעדר” – „פברואר 1942” הוא כנראה תאריך ההודעה. בזיכרונות נכתב שנפל בסטלינגרד, אבל הקרב הזה התחיל רק בקיץ 1942. הדף, שנכתב בישראל בידי אלמנתו, מאשר שוב שהוריו היו רפאל ורחל.',
       en:'This was the first source we found on Avraham\'s fate. The Soviet army records make it more precise: contact with him was lost already in 1941, and he was recorded as "missing" – "February 1942" is probably the date of the notice. The memoir says he fell at Stalingrad, but that battle began only in the summer of 1942. Written in Israel by his widow, the page confirms once more that his parents were Refael and Rachel.'}},
 
+ph_betty_shlika: {kind:'photo', date:'1948',
+ title:{he:'בטי ושליקה ברחוב, כנראה וינה, 1948–1949', en:'Betty and Shlika on a street, probably Vienna, 1948–1949'},
+ source:{he:'תמונה מאלבום המשפחה', en:'A photograph from the family album'},
+ what:{he:'בטי מחזיקה בידה של בתה הקטנה, שליקה (רחל), ברחוב מרוצף בעיר; מאחוריהן בתי דירות גבוהים ובית פינה עם מגדל וכיפה.', en:'Betty holds the hand of her little daughter, Shlika (Rachel), on a cobbled city street; behind them are tall apartment houses and a corner building with a tower and a cupola.'},
+ why:{he:'שליקה נראית כאן בת שנתיים-שלוש. היא נולדה במאי 1946, ולכן התמונה צולמה כנראה ב-1948–1949 – בשנים שבהן חיה המשפחה בווינה, לפני העלייה לישראל. היא אחת התמונות הבודדות של שליקה, שנפטרה ב-1950. את הרחוב המדויק עוד לא זיהינו.', en:'Shlika looks two or three years old here. She was born in May 1946, so the photo was probably taken in 1948–1949 – the years the family lived in Vienna, before they emigrated to Israel. It is one of the few photographs of Shlika, who died in 1950. We have not yet identified the exact street.'}},
+
 yv_avraham_photo: {kind:'photo', date:'',
  title:{he:'תמונתו של אברהם', en:'Avraham\'s photograph'},
  source:{he:'יד ושם (התמונה שצורפה לדף העד, רשומה 14167487)', en:'Yad Vashem (the photo attached to the testimony, record 14167487)'},

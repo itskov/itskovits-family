@@ -312,7 +312,7 @@ window.EVENTS = [
  story:W('<p>בזמן המלחמה נולדה ליעקב ולבטי בת. היא נקראה רחל, על שם אמו של יעקב, ובמשפחה קראו לה שליקה.</p><p>שנת הלידה שלה אינה ודאית: בזיכרונות – 1942; ברשימת העולים של 1949 – 1943; ובכרטיס הפליטים – 2 במאי 1946.</p>',
            '<p>During the war Yaakov and Betty had a daughter. She was named Rachel, after Yaakov\'s mother, and the family called her Shlika.</p><p>Her year of birth is uncertain: the memoir says 1942; the 1949 arrival list says 1943; and the refugee card says 2 May 1946.</p>'),
  how:W('שלושה מקורות, שלוש שנים שונות. ייתכן שרישום הקבורה שלה בבית העלמין סגולה יכריע.','Three sources, three different years. Her burial record at the Segula cemetery may settle it.'),
- people:['yaakov','betty'], docs:['a_family_front','i_atzmaut']},
+ people:['yaakov','betty'], docs:['a_family_front','i_atzmaut','ph_betty_shlika']},
 
 {id:'tony_marriage', d:'1943-03-30', when:W('30 במרץ 1943','30 March 1943'), era:3, side:['b'], c:'sure',
  title:W('טוני נישאת לזאב (לופו) זלמנוביץ׳','Tony marries Ze\'ev (Lupu) Zalmanovici'),
@@ -338,7 +338,7 @@ window.EVENTS = [
  story:W('<p>בווינה, שעדיין הייתה הרוסה מההפצצות, שוכנה המשפחה במחנה עקורים ברחוב פצלגאסה, ואחר כך בבית החולים רוטשילד – בניין גדול ששימש מרכז לפליטים יהודים. יעקב עבד כרוכל, ונחום למד ב„חדר” ואחר כך בבית ספר עברי; שם סיים את כיתה א׳.</p><p>שליקה הקטנה חלתה בדלקת קרום המוח, ואושפזה בבית חולים במשך כל התקופה בווינה. הרופאים טיפלו בה בתרופה חדשה, סטרפטומיצין. לפי זיכרון המשפחה הייתה „הילדה הראשונה בעולם” שקיבלה את הזריקה. בדקנו את הספרות הרפואית של אותה תקופה: נראה שהייתה בין הילדים הראשונים שטופלו בתרופה בווינה – אבל לא הראשונה.</p>',
            '<p>In Vienna, still in ruins from the bombing, the family was housed in a DP camp on Petzelgasse, and later in the Rothschild Hospital – a large building that served as a centre for Jewish refugees. Yaakov worked as a peddler, and Nahum studied in a "cheder" and then in a Hebrew school, where he finished first grade.</p><p>Little Shlika fell ill with meningitis and was in hospital for the whole time in Vienna. The doctors treated her with a new drug, streptomycin. Family memory says she was "the first child in the world" to receive the injection. We checked the medical literature of the time: it seems she was among the first children treated with the drug in Vienna – but not the first.</p>'),
  how:W('זיכרונותיו של נחום. מחקר בעיתונות ובספרות הרפואית של וינה בשנים 1947–1950 מצא שבית החולים לילדים של אוניברסיטת וינה התחיל לטפל בילדים בסטרפטומיצין בשנת 1947; שמה של שליקה אינו מופיע בפרסומים.','Nahum\'s memoir. Research in the Viennese newspapers and medical literature of 1947–1950 found that the Vienna University Children\'s Clinic began treating children with streptomycin in 1947; Shlika\'s name does not appear in the publications.'),
- people:['yaakov','betty'], docs:[],
+ people:['yaakov','betty'], docs:['ph_betty_shlika'],
  links:[wiki('בית החולים רוטשילד, וינה (ויקיפדיה)','https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93_(%D7%95%D7%99%D7%A0%D7%94)','Rothschild Hospital, Vienna (Wikipedia)','https://en.wikipedia.org/wiki/Rothschild_Hospital')]},
 
 {id:'strul_austria', d:'1947-11-01', when:W('נובמבר 1947','November 1947'), era:4, side:['l'], c:'likely',
@@ -414,7 +414,7 @@ window.EVENTS = [
            '<p>In Israel Shlika was admitted to the Beilinson hospital, and Betty sat by her bed most hours of the day. She needed streptomycin injections, which were not available in the country. The hospital in Austria and the Ministry of Health sent the injections – but they arrived too late. Shlika died in 1950 and was buried in the Segula cemetery in Petah Tikva.</p>'),
  how:W('זיכרונותיו של נחום. את תאריך הפטירה המדויק ואת מקום הקבר עוד לא מצאנו; אפשר לבקש את תעודת הפטירה ממשרד הפנים ואת רישום הקבורה מחברה קדישא בפתח תקווה.','Nahum\'s memoir. We have not yet found the exact date of death or the grave; the death certificate can be requested from the Population Authority, and the burial record from the Petah Tikva burial society.'),
  quote:{he:'„שליקה נפטרה ב-1950 והיא בת שבע בלבד. נקברה בבית העלמין ‚סגולה׳ בפתח תקוה.”', en:'"Shlika died in 1950, only seven years old. She was buried in the Segula cemetery in Petah Tikva."', src:MEMOIR},
- people:['yaakov','betty'], docs:[],
+ people:['yaakov','betty'], docs:['ph_betty_shlika'],
  links:[wiki('בית העלמין סגולה – ויקיפדיה','https://he.wikipedia.org/wiki/%D7%A1%D7%92%D7%95%D7%9C%D7%94_(%D7%91%D7%99%D7%AA_%D7%A2%D7%9C%D7%9E%D7%99%D7%9F)','Segula cemetery – Hebrew Wikipedia','https://he.wikipedia.org/wiki/%D7%A1%D7%92%D7%95%D7%9C%D7%94_(%D7%91%D7%99%D7%AA_%D7%A2%D7%9C%D7%9E%D7%99%D7%9F)')]},
 
 {id:'ita_died', d:'1952-07-09', when:W('9 ביולי 1952','9 July 1952'), era:5, side:['b'], c:'sure',

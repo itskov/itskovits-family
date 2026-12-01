@@ -320,7 +320,7 @@ betty: {g:'f', side:'b', gen:3, focus:true,
   {he:'אחרי 1966 עבדה במטבח של ישיבת באר יעקב', en:'After 1966 she worked in the kitchen of the Be\'er Ya\'akov yeshiva', c:'memory', d:[]},
   {he:'נפטרה ב-2005, נקברה בבאר יעקב', en:'Died in 2005, buried in Be\'er Ya\'akov', c:'likely', d:['mh_betty']}],
  parents:['nahman','ita'], spouse:'yaakov',
- docs:['act1915_1757','z_betty_margin','a_family_front','i_atzmaut','mh_betty']},
+ docs:['act1915_1757','z_betty_margin','a_family_front','i_atzmaut','mh_betty','ph_betty_shlika']},
 
 isac: {g:'m', side:'y', gen:3, infant:true,
  name:{he:'יצחק (איסאק)', en:'Isac (Yitzhak)'},

@@ -32,7 +32,7 @@ he: {
  noDocs:'לאירוע הזה אין מסמך מקורי – הוא ידוע מזיכרונות המשפחה.', noDocsP:'עוד לא מצאנו מסמך על אדם זה.',
  treeHelp:'העבירו את העכבר על אדם כדי לראות מי הוא; לחצו כדי לקרוא את סיפורו ולראות את כל המסמכים. הקווים מחברים הורים לילדיהם, וטבעת ⚭ מסמנת נישואים.',
  gen1:'הסבים והסבתות של יעקב ובטי', gen2:'ההורים – וילדיהם', gen3:'יעקב ובטי',
- kidsl:'הבנים של לייב ופאני', kidsy:'האחים של יעקב', kidsb:'האחים והאחיות של בטי',
+ kidsl:'הבנים של לייב ופאני', kidsy:'האחים של יעקב', kidsb:'האחים והאחיות של בטי', kidsc:'בתם של קלרה ומאיר', mClara:'משפחת קלרה – אחותה של איטה',
  married:'נישאו', marriage:'החתונה', photoUnsure:'התמונה כנראה שלו – לא מוכח', memoir:'מתוך הזיכרונות',
  mFocus:'יעקב ובטי', mYParents:'ההורים של יעקב', mBParents:'ההורים של בטי', mGrand:'הסבים והסבתות',
  mOf:id => 'ההורים של ' + (P[id] ? P[id].name.he.split(' (')[0].split(' ')[0] : ''), mLeib:'משפחת לייב – אחיו של רפאל', mBrener:'ההורים של פאני',
@@ -67,7 +67,7 @@ en: {
  noDocs:'There is no original document for this event – it is known from family memory.', noDocsP:'We have not yet found a document about this person.',
  treeHelp:'Point at a person to see who they are; click to read their story and see all the documents. The lines connect parents to their children, and a ring ⚭ marks a marriage.',
  gen1:'Yaakov and Betty\'s grandparents', gen2:'The parents – and their children', gen3:'Yaakov and Betty',
- kidsl:'Leib and Fani\'s sons', kidsy:'Yaakov\'s brothers', kidsb:'Betty\'s brothers and sisters',
+ kidsl:'Leib and Fani\'s sons', kidsy:'Yaakov\'s brothers', kidsb:'Betty\'s brothers and sisters', kidsc:'Clara and Meier\'s daughter', mClara:'Clara\'s family – Ita\'s sister',
  married:'married', marriage:'The wedding', photoUnsure:'Probably his photo – not proven', memoir:'From the memoir',
  mFocus:'Yaakov and Betty', mYParents:'Yaakov\'s parents', mBParents:'Betty\'s parents', mGrand:'The grandparents',
  mOf:id => (P[id] ? P[id].name.en.split(' (')[0].split(' ')[0] : '') + '\'s parents', mLeib:'Leib\'s family – Refael\'s brother', mBrener:'Fani\'s parents',
@@ -216,9 +216,10 @@ const TREE = {
   top: [['moise_brener', 'sura_malca'], ['iancu_itic', 'malca'], ['itic_segal', 'ita_segal'], ['avram_goldstein', 'rebeca'], ['eliyahu', 'mariasa']],
   mid: [{c:['fani', 'leib'], kids:['iancu_sulem', 'moise', 'haim_strul'], k:'kidsl', side:'l'},
         {c:['refael', 'rachel'], kids:['isac', 'avraham', 'pascu'], k:'kidsy', side:'y', down:'yaakov'},
-        {c:['nahman', 'ita'], kids:['avram_g', 'mariesa', 'tony', 'yosef'], k:'kidsb', side:'b', down:'betty'}],
+        {c:['nahman', 'ita'], kids:['avram_g', 'mariesa', 'tony', 'yosef'], k:'kidsb', side:'b', down:'betty'},
+        {c:['clara', 'meier_aizenfrati'], kids:['ana_aizenfrati'], k:'kidsc', side:'b'}],
   links: [[['moise_brener', 'sura_malca'], ['fani']], [['iancu_itic', 'malca'], ['leib', 'refael']], [['itic_segal', 'ita_segal'], ['rachel']],
-          [['avram_goldstein', 'rebeca'], ['nahman']], [['eliyahu', 'mariasa'], ['ita']]]
+          [['avram_goldstein', 'rebeca'], ['nahman']], [['eliyahu', 'mariasa'], ['ita', 'clara']]]
 };
 let treeScale = 1, treeAuto = true;
 
@@ -314,6 +315,7 @@ function renderTreeMobile() {
   h += g(t('mGrand'), fam(t('mOf')('refael'), mcouple('iancu_itic', 'malca')) + fam(t('mOf')('rachel'), mcouple('itic_segal', 'ita_segal')) +
          fam(t('mOf')('nahman'), mcouple('avram_goldstein', 'rebeca')) + fam(t('mOf')('ita'), mcouple('eliyahu', 'mariasa')));
   h += g(t('mLeib'), fam('', mcouple('leib', 'fani') + mkids(['iancu_sulem', 'moise', 'haim_strul'], 'kidsl')) + fam(t('mBrener'), mcouple('moise_brener', 'sura_malca')));
+  h += g(t('mClara'), fam('', mcouple('clara', 'meier_aizenfrati') + mkids(['ana_aizenfrati'], 'kidsc')));
   $('#tree-mobile').innerHTML = h;
 }
 

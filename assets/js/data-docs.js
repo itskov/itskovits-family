@@ -398,6 +398,18 @@ yv_avraham_pot: {kind:'testimony', date:'1991-05-19',
  why:{he:'זה המקור הראשון שמצאנו על גורלו של אברהם. רשומות הצבא הסובייטי מדייקות אותו: הקשר איתו אבד כבר ב-1941, והוא נרשם „נעדר” – „פברואר 1942” הוא כנראה תאריך ההודעה. בזיכרונות נכתב שנפל בסטלינגרד, אבל הקרב הזה התחיל רק בקיץ 1942. הדף, שנכתב בישראל בידי אלמנתו, מאשר שוב שהוריו היו רפאל ורחל.',
       en:'This was the first source we found on Avraham\'s fate. The Soviet army records make it more precise: contact with him was lost already in 1941, and he was recorded as "missing" – "February 1942" is probably the date of the notice. The memoir says he fell at Stalingrad, but that battle began only in the summer of 1942. Written in Israel by his widow, the page confirms once more that his parents were Refael and Rachel.'}},
 
+act1911_bacau120: {kind:'civil', date:'1911-09-14',
+ title:{he:'החתונה של קלרה, אחותה של איטה, 14 בספטמבר 1911', en:'The wedding of Clara, Ita\'s sister, 14 September 1911'},
+ source:{he:'בקאו · ספר הנישואים 1911, רישום מס׳ 120', en:'Bacău · Marriages 1911, act no. 120'},
+ what:{he:'קלרה רבינוביץ׳, בת 22, ילידת איבנשט ותושבת המקום – „בתם של איליה רבינוביץ׳, סוחר, ושל מראשה רבינוביץ׳”, שניהם מאיבנשט – נישאת למאיר אברהם אייזנפרץ׳, בן 26, פקיד מסחרי, יליד ואלאה ראה ותושב בקאו, בנם של מרקו וחילה אייזנפרץ׳.', en:'Clara Rabinovici, 22, born in and living in Ivănești – "daughter of Ilie Rabinovici, merchant, and of Marasa Rabinovici", both of Ivănești – marries Meier Avram Aizenfrați, 26, a commercial clerk born in Valea Rea and living in Bacău, son of Marcu and Chilla Aizenfrați.'},
+ why:{he:'מכאן גילינו שלאיטה הייתה אחות: אותם הורים בדיוק. התעודה גם מראה שבספטמבר 1911 הוריה של איטה עוד היו בחיים – והם נפטרו בשנתיים שלפני חתונתה של איטה.', en:'This is how we found out that Ita had a sister: exactly the same parents. The record also shows that in September 1911 Ita\'s parents were still alive – they died in the two years before Ita\'s own wedding.'}},
+
+act1914_buhusi33: {kind:'civil', date:'1914-03-19',
+ title:{he:'הלידה של אנה אייזנפרץ׳, בת דודתה של בטי, 18 במרץ 1914', en:'The birth of Ana Aizenfrați, Betty\'s first cousin, 18 March 1914'},
+ source:{he:'בוהוש · ספר הלידות 1914, רישום מס׳ 33', en:'Buhuși · Births 1914, act no. 33'},
+ what:{he:'בארבע לפנות בוקר ב-18 במרץ 1914 נולדה בבוהוש בת, אנה, למאיר אברהם אייזנפרץ׳, בן 29, ולקלרה לבית רבינוביץ׳, בת 25, שגרו ברחוב רומן.', en:'At four in the morning on 18 March 1914 a daughter, Ana, was born in Buhuși to Meir Avram Aizenfrați, 29, and Clara née Rabinovici, 25, who lived on Roman Street.'},
+ why:{he:'אנה היא בת דודתה של בטי – בתה של אחות אמה. היא נולדה שנה וחצי לפני בטי.', en:'Ana is Betty\'s first cousin – the daughter of her mother\'s sister. She was born a year and a half before Betty.'}},
+
 ph_goldstein_family: {kind:'photo', date:'',
  title:{he:'משפחת גולדשטיין בסטודיו לצילום, בערך 1922–1924', en:'The Goldstein family in a photo studio, about 1922–1924'},
  source:{he:'תמונה מאלבום המשפחה (צבועה ביד)', en:'A photograph from the family album (hand-tinted)'},

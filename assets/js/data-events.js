@@ -96,6 +96,22 @@ window.EVENTS = [
  how:W('תעודת הנישואים המקורית, שני עמודים (רישום 284/1909). בה כתוב שהחתן הוא „בנם של המנוח יאנקו איטיקוביץ׳ ושל מלכה”.','The original marriage record, two pages (act 284/1909). It says the groom is "the son of the late Iancu Iticovici and of Malca".'),
  people:['leib','fani','moise_brener','sura_malca'], docs:['act1909_284_p1','act1909_284_p2','z_leib_sigs']},
 
+{id:'clara_marriage', d:'1911-09-14', when:W('14 בספטמבר 1911','14 September 1911'), era:2, side:['b'], c:'sure',
+ title:W('קלרה, אחותה של איטה, נישאת בבקאו','Clara, Ita\'s sister, marries in Bacău'),
+ short:W('קלרה רבינוביץ׳ מאיבנשט נישאת למאיר אברהם אייזנפרץ׳. התעודה מגלה שלאיטה הייתה אחות – ושהוריהן עוד היו בחיים ב-1911.','Clara Rabinovici of Ivănești marries Meier Avram Aizenfrați. The record reveals that Ita had a sister – and that their parents were still alive in 1911.'),
+ story:W('<p>ב-14 בספטמבר 1911 נישאה בבקאו קלרה רבינוביץ׳, בת 22, מאיבנשט, למאיר אברהם אייזנפרץ׳, פקיד מסחרי בן 26. בתעודה נכתב שהיא „בתם של איליה רבינוביץ׳, סוחר, ושל מראשה רבינוביץ׳”, שניהם גרים באיבנשט – אותם הורים של איטה. כך גילינו שלאיטה הייתה אחות, ושהוריה, שבחתונתה ב-1913 כבר היו מנוחים, נפטרו בשנתיים שבין שתי החתונות.</p>',
+           '<p>On 14 September 1911 in Bacău, Clara Rabinovici, 22, of Ivănești, married Meier Avram Aizenfrați, a 26-year-old commercial clerk. The record says she is "the daughter of Ilie Rabinovici, merchant, and of Marasa Rabinovici", both living in Ivănești – the same parents as Ita\'s. That is how we discovered that Ita had a sister, and that her parents, already dead by her wedding in 1913, died in the two years between the two weddings.</p>'),
+ how:W('תעודת הנישואים המקורית (בקאו, רישום 120/1911), בפורטל הארכיון הלאומי של רומניה.','The original marriage record (Bacău, act 120/1911), on the Romanian National Archives portal.'),
+ people:['clara','meier_aizenfrati','eliyahu','mariasa','ita'], docs:['act1911_bacau120']},
+
+{id:'ana_born', d:'1914-03-18', when:W('18 במרץ 1914','18 March 1914'), era:2, side:['b'], c:'sure',
+ title:W('אנה, בת דודתה של בטי, נולדת','Ana, Betty\'s first cousin, is born'),
+ short:W('לקלרה ולמאיר אברהם אייזנפרץ׳ נולדת בת, אנה, בעיירה בוהוש.','Clara and Meier Avram Aizenfrați have a daughter, Ana, in the small town of Buhuși.'),
+ story:W('<p>בארבע לפנות בוקר ב-18 במרץ 1914 נולדה בבוהוש אנה, בתם של מאיר אברהם אייזנפרץ׳, בן 29, ושל קלרה לבית רבינוביץ׳, בת 25. אנה היא בת דודתה של בטי, ונולדה שנה וחצי לפניה.</p>',
+           '<p>At four in the morning on 18 March 1914, Ana was born in Buhuși, the daughter of Meier Avram Aizenfrați, 29, and Clara née Rabinovici, 25. Ana is Betty\'s first cousin, born a year and a half before her.</p>'),
+ how:W('תעודת הלידה המקורית (בוהוש, רישום 33/1914).','The original birth record (Buhuși, act 33/1914).'),
+ people:['ana_aizenfrati','clara','meier_aizenfrati'], docs:['act1914_buhusi33']},
+
 {id:'refael_marriage', d:'1909-10-03', when:W('3 באוקטובר 1909','3 October 1909'), era:2, side:['y'], c:'sure',
  title:W('רפאל ורחל מתחתנים','Refael and Rachel marry'),
  short:W('הוריו של יעקב מתחתנים בבית העירייה של גאלאץ: רפאל, פחח בן 26, ורחל (רסלה), בת 24.','Yaakov\'s parents marry at Galați town hall: Refael, a 26-year-old tinsmith, and Rachel (Rasela), 24.'),

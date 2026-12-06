@@ -242,12 +242,12 @@ window.EVENTS = [
  people:['rachel','refael'], docs:['z_m383_margin','z_m385_divorce','act1916_289']},
 
 /* ═══ 3. Between the wars, and the war ═══ */
-{id:'yosef_born', d:'1920-01-01', when:W('בערך 1920','About 1920'), era:3, side:['b'], c:'memory',
+{id:'yosef_born', d:'1924-01-01', when:W('1924','1924'), era:3, side:['b'], c:'memory',
  title:W('יוסף, אחיה הצעיר של בטי, נולד','Yosef, Betty\'s younger brother, is born'),
- short:W('לפי עץ המשפחה נולד יוסף, הצעיר בילדיהם של נחמן ואיטה.','According to the family tree, Yosef – the youngest of Nahman and Ita\'s children – is born.'),
- story:W('<p>בערך ב-1920 נולד לנחמן ולאיטה בן, יוסף – הצעיר בילדיהם. שנים רבות אחר כך, בישראל, גר עם אמו בשיכון מזרח בראשון לציון.</p>',
-           '<p>In about 1920 Nahman and Ita had a son, Yosef – their youngest. Many years later, in Israel, he lived with his mother in Shikun Mizrah, Rishon LeZion.</p>'),
- how:W('עץ המשפחה ב-MyHeritage וזיכרונותיו של נחום. רשומות גאלאץ משנת 1920 ואילך עדיין אינן זמינות ברשת, ולכן לא מצאנו את תעודת הלידה.','The family tree on MyHeritage and Nahum\'s memoir. The Galați records from 1920 on are not yet online, so we have not found the birth record.'),
+ short:W('נולד יוסף (יוסי), הצעיר בילדיהם של נחמן ואיטה.','Yosef (Yosi) – the youngest of Nahman and Ita\'s children – is born.'),
+ story:W('<p>ב-1924 נולד לנחמן ולאיטה בן, יוסף (יוסי) – הצעיר בילדיהם. שנים רבות אחר כך, בישראל, גר עם אמו בשיכון מזרח בראשון לציון.</p>',
+           '<p>In 1924 Nahman and Ita had a son, Yosef (Yosi) – their youngest. Many years later, in Israel, he lived with his mother in Shikun Mizrah, Rishon LeZion.</p>'),
+ how:W('זיכרון המשפחה (בעץ המשפחה ב-MyHeritage נרשם קודם „בערך 1920”). רשומות גאלאץ משנת 1919 ואילך עדיין אינן זמינות ברשת, ולכן לא מצאנו את תעודת הלידה.','Family knowledge (the family tree on MyHeritage had "about 1920"). The Galați records from 1919 on are not yet online, so we have not found the birth record.'),
  people:['yosef','nahman','ita'], docs:['mh_toni']},
 
 {id:'leib_sons_marry', d:'1937-10-28', when:W('סוף שנות ה-30','Late 1930s'), era:3, side:['l'], c:'likely',

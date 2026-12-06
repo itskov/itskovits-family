@@ -428,6 +428,12 @@ ph_yaakov_betty_children: {kind:'photo', date:'',
  what:{he:'יעקב, במשקפיים ובעניבה, עומד מאחור; בטי יושבת לפניו, ולצידם ילד וילדה קטנה עם סרט בשיער.', en:'Yaakov, in glasses and a tie, stands at the back; Betty sits in front of him, with a boy and a small girl with a bow in her hair.'},
  why:{he:'תמונה משפחתית של יעקב ובטי. תאריכה ומקומה עוד לא ידועים.', en:'A family photograph of Yaakov and Betty. Its date and place are not yet known.'}},
 
+ph_shlika_nurse: {kind:'photo', date:'',
+ title:{he:'שליקה בזרועות אחות, כנראה וינה, 1948–1949', en:'Shlika in a nurse\'s arms, probably Vienna, 1948–1949'},
+ source:{he:'תמונה מאלבום המשפחה. בשולי התמונה כתוב ביד, בדיו דהויה: „ר[ש]יקה איצקוביץ׳” (Ra[ș]ica Itcovici).', en:'A photograph from the family album. Handwritten in faded ink along the bottom edge: "Ra[ș]ica Itcovici".'},
+ what:{he:'אחות במדים לבנים – כובע, צווארון וסינר ארוך – מחייכת ומחזיקה בזרועותיה את שליקה הקטנה, ילדה כהת שיער בת שנה וחצי עד שנתיים וחצי, עם סרט לבן גדול בשיער ושמלה משובצת.', en:'A nurse in white uniform – cap, collar and long apron – smiles as she holds little Shlika, a dark-haired girl of about one and a half to two and a half, with a big white bow in her hair and a checked dress.'},
+ why:{he:'שליקה אושפזה בווינה בשנים 1947–1949 בגלל דלקת קרום המוח, וטופלה בסטרפטומיצין. במשפחה סיפרו שהתמונה הזאת התפרסמה בעיתון או בפרסום רפואי; את הפרסום עצמו עוד לא מצאנו. גילה של הילדה בתמונה מתאים יותר ללידה ב-1946 (כמו בכרטיס הפליטים) מאשר ללידה ב-1942.', en:'Shlika was in hospital in Vienna in 1947–1949 with meningitis, and was treated with streptomycin. The family says this picture was published in a newspaper or a medical publication; we have not yet found the publication itself. The child\'s apparent age fits a birth in 1946 (as on the refugee card) better than a birth in 1942.'}},
+
 ph_shlika_pram: {kind:'photo', date:'',
  title:{he:'שליקה ליד עגלת תינוק, שנות ה-40', en:'Shlika by a pram, 1940s'},
  source:{he:'תמונה מאלבום המשפחה', en:'A photograph from the family album'},

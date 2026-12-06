@@ -216,7 +216,7 @@ const TREE = {
   top: [['moise_brener', 'sura_malca'], ['iancu_itic', 'malca'], ['itic_segal', 'ita_segal'], ['avram_goldstein', 'rebeca'], ['eliyahu', 'mariasa']],
   mid: [{c:['fani', 'leib'], kids:['iancu_sulem', 'moise', 'haim_strul'], k:'kidsl', side:'l'},
         {c:['refael', 'rachel'], kids:['isac', 'avraham', 'pascu'], k:'kidsy', side:'y', down:'yaakov'},
-        {c:['nahman', 'ita'], kids:['avram_g', 'mariesa', 'tony', 'yosef'], k:'kidsb', side:'b', down:'betty'},
+        {c:['nahman', 'ita'], kids:['avram_g', 'mariesa', 'tony', 'avram_1919', 'yosef'], k:'kidsb', side:'b', down:'betty'},
         {c:['clara', 'meier_aizenfrati'], kids:['ana_aizenfrati'], k:'kidsc', side:'b'}],
   links: [[['moise_brener', 'sura_malca'], ['fani']], [['iancu_itic', 'malca'], ['leib', 'refael']], [['itic_segal', 'ita_segal'], ['rachel']],
           [['avram_goldstein', 'rebeca'], ['nahman']], [['eliyahu', 'mariasa'], ['ita', 'clara']]]
@@ -311,7 +311,7 @@ function renderTreeMobile() {
   let h = '';
   h += g(t('mFocus'), fam('', mcouple('yaakov', 'betty') + '<p class="kids-note">' + esc(L(P.yaakov.kids)) + '</p>'));
   h += g(t('mYParents'), fam('', mcouple('refael', 'rachel') + mkids(['isac', 'avraham', 'pascu'], 'kidsy')));
-  h += g(t('mBParents'), fam('', mcouple('nahman', 'ita') + mkids(['avram_g', 'mariesa', 'tony', 'yosef'], 'kidsb')));
+  h += g(t('mBParents'), fam('', mcouple('nahman', 'ita') + mkids(['avram_g', 'mariesa', 'tony', 'avram_1919', 'yosef'], 'kidsb')));
   h += g(t('mGrand'), fam(t('mOf')('refael'), mcouple('iancu_itic', 'malca')) + fam(t('mOf')('rachel'), mcouple('itic_segal', 'ita_segal')) +
          fam(t('mOf')('nahman'), mcouple('avram_goldstein', 'rebeca')) + fam(t('mOf')('ita'), mcouple('eliyahu', 'mariasa')));
   h += g(t('mLeib'), fam('', mcouple('leib', 'fani') + mkids(['iancu_sulem', 'moise', 'haim_strul'], 'kidsl')) + fam(t('mBrener'), mcouple('moise_brener', 'sura_malca')));

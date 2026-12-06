@@ -267,6 +267,14 @@ window.EVENTS = [
  quote:{he:'„נולדתי בחודש השביעי להוריי בטי ויעקוב איצקוביץ, וקראו את שמי על שם סבי – אבי אימי נחמן (נלו), ז״ל, ובישראל הוסב שמי לנחום.”', en:'"I was born in the seventh month to my parents Betty and Yaakov Itskovits, and they named me after my grandfather – my mother\'s father, Nahman (Nelu), of blessed memory; in Israel my name was changed to Nahum."', src:MEMOIR},
  people:['nahman'], docs:[]},
 
+{id:'avram_drowned', d:'1939-07-04', when:W('4 ביולי 1939','4 July 1939'), era:3, side:['b'], c:'sure',
+ title:W('אברהם, אחיה של בטי, טובע בדנובה','Betty\'s brother Avram drowns in the Danube'),
+ short:W('אחיה הצעיר של בטי, בן 20, טובע באגם רדוד על הגדה שמנגד של הדנובה, ליד הכפר פיסיקה.','Betty\'s younger brother, aged 20, drowns in a shallow lake on the far bank of the Danube, near the village of Pisica.'),
+ story:W('<p>ב-4 ביולי 1939, י״ז בתמוז תרצ״ט, יצא אברהם גולדשטיין, בן 20, אחיה של בטי, לטיול עם כמה חברים אל הגדה שמנגד של הדנובה. ליד הכפר פיסיקה (היום גרינדו, מחוז טולצ׳ה) נכנסו הצעירים לרחוץ באגמים רדודים. אברהם נלכד במערבולת וטבע. גופתו נמשתה כעבור שעה, והפרקליטות בטולצ׳ה מסרה אותה למשפחה לקבורה.</p><p>זה הסיפור שהמשפחה שמרה, בשם בטי: „אברהם טבע בדנובה”. אמו, איטה, נפטרה ב-1952 ב-16 בתמוז – כמעט ביום השנה למותו.</p>',
+           '<p>On 4 July 1939, 17 Tammuz 5699, Avram Goldstein, aged 20, Betty\'s brother, went on an excursion with several friends to the far bank of the Danube. Near the village of Pisica (today Grindu, Tulcea county) the young men went bathing in some shallow lakes. Avram was caught in a whirlpool and drowned. His body was recovered an hour later, and the prosecutor\'s office in Tulcea released it to the family for burial.</p><p>This is the story the family kept, in Betty\'s name: "Avram drowned in the Danube". His mother, Ita, died in 1952 on 16 Tammuz – almost on the anniversary of his death.</p>'),
+ how:W('ידיעה בעיתון הגאלאצי „אקואול”, 5 ביולי 1939 („אתמול”). אפשר שהטביעה הייתה יום קודם, ב-3 ביולי. תעודת הפטירה עוד לא נמצאה.','A report in the Galați newspaper Ecoul, 5 July 1939 ("yesterday"). The drowning may have been a day earlier, on 3 July. The death record has not yet been found.'),
+ people:['avram_1919'], docs:['np_ecoul1939']},
+
 {id:'yaakov_betty_marriage', d:'1940-03-14', when:W('14 במרץ 1940','14 March 1940'), era:3, side:['y','b'], c:'sure', star:true,
  title:W('יעקב ובטי מתחתנים','Yaakov and Betty marry'),
  short:W('בעיריית גאלאץ נישאים יעקב (יאנקו) איצקוביץ, בן 28, ובטי גולדשטיין, בת 24.','At Galați town hall Yaakov (Iancu) Itskovits, 28, marries Betty Goldstein, 24.'),

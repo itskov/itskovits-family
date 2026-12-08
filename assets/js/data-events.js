@@ -169,6 +169,14 @@ window.EVENTS = [
  how:W('תעודת הלידה המקורית (2025/1911).','The original birth record (2025/1911).'),
  people:['moise','leib','fani'], docs:['act1911_2025']},
 
+{id:'ilie_died', d:'1912-11-17', when:W('17 בנובמבר 1912','17 November 1912'), era:2, side:['b'], c:'sure',
+ title:W('אליהו רבינוביץ׳, אביה של איטה, נפטר בוואסלוי','Eliyahu Rabinovici, Ita\'s father, dies in Vaslui'),
+ short:W('איליה (אליהו) רבינוביץ׳ מאיבנשט נפטר בבית החולים היהודי בוואסלוי, בן 67 ואלמן. התעודה מגלה את שמות הוריו – נוסם וגולדה.','Ilie (Eliyahu) Rabinovici of Ivănești dies in the Jewish hospital in Vaslui, aged 67 and a widower. The record reveals his parents\' names – Nusem and Golda.'),
+ story:W('<p>ב-17 בנובמבר 1912 נפטר בבית החולים היהודי בוואסלוי איליה רבינוביץ׳, בן 67, אביהן של איטה ושל קלרה. הוא גר בכפר איבנשט, ונולד בכפר פונגשט הסמוך, בנם של נוסם וגולדה רבינוביץ׳. הוא כבר היה אלמן: מריאשה, אשתו, נפטרה בשנה שאחרי החתונה של קלרה. שנה אחר כך, כשאיטה נישאה בגאלאץ, היא כבר הייתה יתומה משני הוריה.</p>',
+           '<p>On 17 November 1912 Ilie Rabinovici, 67, the father of Ita and Clara, died in the Jewish hospital in Vaslui. He lived in the village of Ivănești, and had been born in the nearby village of Pungești, the son of Nusem and Golda Rabinovici. He was already a widower: Mariasa, his wife, had died in the year after Clara\'s wedding. A year later, when Ita married in Galați, she had lost both her parents.</p>'),
+ how:W('תעודת הפטירה המקורית (ואסלוי, רישום 226/1912), בפורטל הארכיון הלאומי של רומניה.','The original death record (Vaslui, act 226/1912), on the Romanian National Archives portal.'),
+ people:['eliyahu','mariasa','ita','clara'], docs:['act1912_vaslui226']},
+
 {id:'avraham_born', d:'1913-01-30', when:W('30 בינואר 1913','30 January 1913'), era:2, side:['y'], c:'sure',
  title:W('אברהם, אחיו של יעקב, נולד','Avraham, Yaakov\'s brother, is born'),
  short:W('בנם השלישי של רפאל ורחל נולד. בתעודה מופיע שם המשפחה של רחל: סגל.','Refael and Rachel\'s third son is born. His birth record gives Rachel\'s family name: Segal.'),

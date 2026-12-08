@@ -23,9 +23,9 @@ window.ERAS = [
  {id:4, title:W('פליטים באוסטריה','Refugees in Austria'), years:W('1947–1949','1947–1949'),
   intro:W('אחרי המלחמה יצאו עשרות אלפי יהודים מרומניה לדרך – דרך הונגריה לאוסטריה ולגרמניה, אל מחנות העקורים, ומשם לארץ ישראל.',
           'After the war tens of thousands of Jews left Romania – through Hungary to Austria and Germany, to the displaced persons\' camps, and from there to the Land of Israel.')},
- {id:5, title:W('בישראל','In Israel'), years:W('1949–2005','1949–2005'),
-  intro:W('בספטמבר 1949 הגיעו יעקב, בטי וילדיהם לישראל. כאן מסתיים הסיפור שלנו – בפטירתם של יעקב (1966) ושל בטי (2005).',
-          'In September 1949 Yaakov, Betty and their children reached Israel. Our story ends here – with the deaths of Yaakov (1966) and Betty (2005).')}
+ {id:5, title:W('בישראל','In Israel'), years:W('1949–2004','1949–2004'),
+  intro:W('בספטמבר 1949 הגיעו יעקב, בטי וילדיהם לישראל. כאן מסתיים הסיפור שלנו – בפטירתם של יעקב (1966) ושל בטי (2004).',
+          'In September 1949 Yaakov, Betty and their children reached Israel. Our story ends here – with the deaths of Yaakov (1966) and Betty (2004).')}
 ];
 
 window.EVENTS = [
@@ -465,12 +465,12 @@ window.EVENTS = [
  how:W('המצבה (תאריך הפטירה ושמות ההורים), וזיכרונותיו של נחום (הנסיבות).','The headstone (the date of death and the parents\' names), and Nahum\'s memoir (the circumstances).'),
  people:['yaakov'], docs:['i_yaakov_stone','mh_yaakov']},
 
-{id:'refael_died', d:'1977-06-01', when:W('1977','1977'), era:5, side:['y'], c:'likely',
+{id:'refael_died', d:'1977-07-27', when:W('27 ביולי 1977','27 July 1977'), era:5, side:['y'], c:'sure',
  title:W('רפאל נפטר','Refael dies'),
  short:W('אביו של יעקב, „סבא רפול”, נפטר בישראל ונקבר בבאר יעקב.','Yaakov\'s father, "Saba Rafool", dies in Israel and is buried in Be\'er Ya\'akov.'),
- story:W('<p>רפאל האריך ימים אחרי בנו. ב-1965 עוד השתתף בשמחות המשפחה, ובמשפחה קראו לו „סבא רפול”. הוא נפטר ב-1977 ונקבר בבאר יעקב. תאריך הפטירה המדויק אינו ידוע לנו – אפשר למצוא אותו על המצבה.</p>',
-           '<p>Refael outlived his son. In 1965 he still took part in family celebrations, and the family called him "Saba Rafool". He died in 1977 and was buried in Be\'er Ya\'akov. We do not know the exact date – it can be found on his headstone.</p>'),
- how:W('עץ המשפחה וזיכרון המשפחה. את המצבה עוד לא צילמנו.','The family tree and family memory. We have not yet photographed the headstone.'),
+ story:W('<p>רפאל האריך ימים אחרי בנו. ב-1965 עוד השתתף בשמחות המשפחה, ובמשפחה קראו לו „סבא רפול”. הוא נפטר ב-27 ביולי 1977 (י״ב באב תשל״ז) ונקבר בבית העלמין של באר יעקב.</p>',
+           '<p>Refael outlived his son. In 1965 he still took part in family celebrations, and the family called him "Saba Rafool". He died on 27 July 1977 (12 Av 5737) and was buried in the Be\'er Ya\'akov cemetery.</p>'),
+ how:W('רישום המצבה שלו בבית העלמין של באר יעקב, באתר BillionGraves (תאריך הפטירה העברי ועברו לועזי). את התמונה המלאה של המצבה עוד לא קראנו.','The record of his headstone in the Be\'er Ya\'akov cemetery, on BillionGraves (the Hebrew date of death and its civil equivalent). We have not yet read the full photograph of the stone.'),
  people:['refael'], docs:['mh_tree']},
 
 {id:'pot_1991', d:'1991-05-19', when:W('19 במאי 1991','19 May 1991'), era:5, side:['y'], c:'sure',
@@ -506,12 +506,12 @@ window.EVENTS = [
  how:W('המצבה, ורישום הקבורה של חברה קדישא ראשון לציון (במאגר GRAVEZ): גוש 5, חלקה 1, שורה 14, קבר 21; וגם עץ המשפחה ב-MyHeritage.','The headstone, and the burial record of the Rishon LeZion burial society (in the GRAVEZ database): block 5, plot 1, row 14, grave 21; and the family tree on MyHeritage.'),
  people:['tony'], docs:['g_tova_stone','mh_toni']},
 
-{id:'betty_died', d:'2005-06-01', when:W('2005','2005'), era:5, side:['b'], c:'likely', star:true,
+{id:'betty_died', d:'2004-12-18', when:W('18 בדצמבר 2004','18 December 2004'), era:5, side:['b'], c:'sure', star:true,
  title:W('בטי נפטרת','Betty dies'),
  short:W('בטי נפטרת, כמעט בת 90, ונקברת בבאר יעקב.','Betty dies, nearly 90, and is buried in Be\'er Ya\'akov.'),
- story:W('<p>אחרי מותו של יעקב ב-1966 גידלה בטי לבדה את ילדיה הצעירים, ועבדה במטבח של ישיבת באר יעקב. היא נפטרה ב-2005, כמעט ארבעים שנה אחרי בעלה, ונקברה בבאר יעקב. כאן מסתיים הסיפור של הדור של יעקב ובטי.</p>',
-           '<p>After Yaakov\'s death in 1966 Betty raised her younger children on her own and worked in the kitchen of the Be\'er Ya\'akov yeshiva. She died in 2005, almost forty years after her husband, and was buried in Be\'er Ya\'akov. Here ends the story of Yaakov and Betty\'s generation.</p>'),
- how:W('עץ המשפחה ב-MyHeritage. את התאריך המדויק אפשר למצוא על המצבה.','The family tree on MyHeritage. The exact date can be found on the headstone.'),
+ story:W('<p>אחרי מותו של יעקב ב-1966 גידלה בטי לבדה את ילדיה הצעירים, ועבדה במטבח של ישיבת באר יעקב. היא נפטרה ב-18 בדצמבר 2004 (ו׳ בטבת תשס״ה), כמעט ארבעים שנה אחרי בעלה, ונקברה לצדו בבאר יעקב, תחת מצבה משותפת. כאן מסתיים הסיפור של הדור של יעקב ובטי.</p>',
+           '<p>After Yaakov\'s death in 1966 Betty raised her younger children on her own and worked in the kitchen of the Be\'er Ya\'akov yeshiva. She died on 18 December 2004 (6 Tevet 5765), almost forty years after her husband, and was buried beside him in Be\'er Ya\'akov, under a shared headstone. Here ends the story of Yaakov and Betty\'s generation.</p>'),
+ how:W('רישום המצבה המשותפת שלה ושל יעקב בבית העלמין של באר יעקב, באתר BillionGraves. עץ המשפחה ב-MyHeritage נתן בטעות 2005.','The record of her and Yaakov\'s shared headstone in the Be\'er Ya\'akov cemetery, on BillionGraves. The MyHeritage family tree wrongly gave 2005.'),
  people:['betty'], docs:['mh_betty']}
 ];
 })();

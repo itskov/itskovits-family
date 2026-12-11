@@ -87,6 +87,14 @@ window.EVENTS = [
  how:W('תעודת הנישואים שלה (1913) נותנת את מקום הלידה, את השנה 1890 ואת גילה, 23. על מצבתה כתוב שנפטרה ב-1952 „בשנת 63 לחייה” – כלומר נולדה בערך ב-1889–1890.','Her marriage record (1913) gives her birthplace, the year 1890 and her age, 23. Her headstone says she died in 1952 "in her 63rd year" – so she was born about 1889–1890.'),
  people:['ita','eliyahu','mariasa'], docs:['z_m1913_bride','i_ita_stone'], links:[wiki('','','Ivănești (Wikipedia)','https://en.wikipedia.org/wiki/Iv%C4%83ne%C8%99ti')]},
 
+{id:'iancu_died', d:'1893-10-07', when:W('7 באוקטובר 1893','7 October 1893'), era:1, side:['y','l'], c:'sure',
+ title:W('יאנקו איצקוביץ׳, אביו של רפאל, נפטר בגאלאץ','Iancu Ițcovici, Refael\'s father, dies in Galați'),
+ short:W('יאנקו, סוחר בן 40, נפטר בביתו ברחוב טראיאן בגאלאץ. מלכה נשארת אלמנה עם שלושה בנים קטנים: רפאל, לייב וחיים.','Iancu, a 40-year-old merchant, dies at home on Traian street in Galați. Malca is left a widow with three young sons: Refael, Leib and Haim.'),
+ story:W('<p>ב-7 באוקטובר 1893, בשתיים לפנות בוקר, נפטר בביתו ברחוב טראיאן 178 בגאלאץ יאנקו איצקוביץ׳, סוחר בן 40. הוא השאיר את מלכה, אשתו, עם שלושה בנים: רפאל, בן 10, לייב, בן 7, וחיים, בן 5. המשפחה, שחיה קודם בכפרים קודלבי ופוצני, כבר עברה אז לעיר. שלושת הבנים גדלו בלי אב, ולמדו מלאכה – רפאל ולייב היו לפחחים.</p>',
+           '<p>On 7 October 1893, at two in the morning, Iancu Ițcovici, a 40-year-old merchant, died at his home at Traian street 178 in Galați. He left Malca, his wife, with three sons: Refael, aged 10, Leib, 7, and Haim, 5. The family, who had earlier lived in the villages of Cudalbi and Puțeni, had already moved to the town. The three boys grew up without a father and learned a trade – Refael and Leib became tinsmiths.</p>'),
+ how:W('תעודת הפטירה המקורית (גאלאץ, רישום 1543/1893), בפורטל הארכיון הלאומי של רומניה.','The original death record (Galați, act 1543/1893), on the Romanian National Archives portal.'),
+ people:['iancu_itic','malca','refael','leib','haim'], docs:['act1893_1543']},
+
 /* ═══ 2. Galați ═══ */
 {id:'leib_marriage', d:'1909-07-23', when:W('23 ביולי 1909','23 July 1909'), era:2, side:['l'], c:'sure',
  title:W('לייב נושא לאישה את פאני ברנר','Leib marries Fani Brener'),

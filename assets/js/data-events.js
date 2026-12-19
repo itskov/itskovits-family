@@ -481,11 +481,11 @@ window.EVENTS = [
  how:W('המצבה (תאריך הפטירה ושמות ההורים), וזיכרונותיו של נחום (הנסיבות).','The headstone (the date of death and the parents\' names), and Nahum\'s memoir (the circumstances).'),
  people:['yaakov'], docs:['i_yaakov_stone','mh_yaakov']},
 
-{id:'refael_died', d:'1977-07-27', when:W('27 ביולי 1977','27 July 1977'), era:5, side:['y'], c:'sure',
+{id:'refael_died', d:'1974-07-31', when:W('31 ביולי 1974','31 July 1974'), era:5, side:['y'], c:'sure',
  title:W('רפאל נפטר','Refael dies'),
  short:W('אביו של יעקב, „סבא רפול”, נפטר בישראל ונקבר בבאר יעקב.','Yaakov\'s father, "Saba Rafool", dies in Israel and is buried in Be\'er Ya\'akov.'),
- story:W('<p>רפאל האריך ימים אחרי בנו. ב-1965 עוד השתתף בשמחות המשפחה, ובמשפחה קראו לו „סבא רפול”. הוא נפטר ב-27 ביולי 1977 (י״ב באב תשל״ז) ונקבר בבית העלמין של באר יעקב.</p>',
-           '<p>Refael outlived his son. In 1965 he still took part in family celebrations, and the family called him "Saba Rafool". He died on 27 July 1977 (12 Av 5737) and was buried in the Be\'er Ya\'akov cemetery.</p>'),
+ story:W('<p>רפאל האריך ימים אחרי בנו. ב-1965 עוד השתתף בשמחות המשפחה, ובמשפחה קראו לו „סבא רפול”. הוא נפטר ב-31 ביולי 1974 (י״ב באב תשל״ד) ונקבר בבית העלמין של באר יעקב. על המצבה חקוקה בטעות השנה תשל״ז (1977); מודעת האבל של מועצת באר יעקב ב„מעריב” מ-4 באוגוסט 1974 מוכיחה שנפטר ב-1974.</p>',
+           '<p>Refael outlived his son. In 1965 he still took part in family celebrations, and the family called him "Saba Rafool". He died on 31 July 1974 (12 Av 5734) and was buried in the Be\'er Ya\'akov cemetery. His headstone wrongly gives the year 5737 (1977); the Be\'er Ya\'akov council\'s condolence notice in Ma\'ariv on 4 August 1974 proves he died in 1974.</p>'),
  how:W('רישום המצבה שלו בבית העלמין של באר יעקב, באתר BillionGraves (תאריך הפטירה העברי ועברו לועזי). את התמונה המלאה של המצבה עוד לא קראנו.','The record of his headstone in the Be\'er Ya\'akov cemetery, on BillionGraves (the Hebrew date of death and its civil equivalent). We have not yet read the full photograph of the stone.'),
  people:['refael'], docs:['mh_tree']},
 

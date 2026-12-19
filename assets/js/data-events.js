@@ -96,6 +96,14 @@ window.EVENTS = [
  people:['iancu_itic','malca','refael','leib','haim'], docs:['act1893_1543']},
 
 /* ═══ 2. Galați ═══ */
+{id:'rahel_marriage', d:'1907-06-01', when:W('1907','1907'), era:2, side:['b'], c:'sure',
+ title:W('רחל, אחותה של איטה, נישאת באיבנשט','Rahel, Ita\'s sister, marries in Ivănești'),
+ short:W('רוחלה (רחל) רבינוביץ׳ נישאת לחיים לופו בכפר איבנשט – הכפר שבו גדלה איטה.','Ruhla (Rahel) Rabinovici marries Haim Lupu in the village of Ivănești – the village where Ita grew up.'),
+ story:W('<p>ב-1907 נישאה בכפר איבנשט רוחלה רבינוביץ׳ לחיים לופו. את תעודת הנישואים מצא הארכיון בוואסלוי בדצמבר 2026, כשחיפש בשבילנו את ילדיהם של איליה ומריאשה רבינוביץ׳. ב-1942 גרו רחל וחיים בטקוץ׳. המשפחה אישרה שרחל הייתה אחותה הבכורה של איטה.</p>',
+           '<p>In 1907, in the village of Ivănești, Ruhla Rabinovici married Haim Lupu. The archive in Vaslui found the marriage record in December 2026, while searching for us for the children of Ilie and Mariasa Rabinovici. In 1942 Rahel and Haim lived in Tecuci. The family confirmed that Rahel was Ita\'s eldest sister.</p>'),
+ how:W('מכתב התשובה של הארכיון הלאומי, שירות מחוז ואסלוי (מס׳ SJANVS-902-C, 17 בדצמבר 2026), ומפקד היהודים של טקוץ׳, 1942. את התעודה עצמה הזמנו.','The reply letter of the National Archives, Vaslui county service (no. SJANVS-902-C, 17 December 2026), and the 1942 census of the Jews of Tecuci. We have ordered the record itself.'),
+ people:['rahel','haim_lupu','eliyahu','mariasa','ita'], docs:['letter2026_vaslui902']},
+
 {id:'leib_marriage', d:'1909-07-23', when:W('23 ביולי 1909','23 July 1909'), era:2, side:['l'], c:'sure',
  title:W('לייב נושא לאישה את פאני ברנר','Leib marries Fani Brener'),
  short:W('בבית העירייה של גאלאץ נישא מאיר-לייב, פחח בן 23, לחוה-פייגה ברנר, בת 20. בתעודה – שמות הוריו, שיגלו שהוא אחיו של רפאל.','At Galați town hall Meer-Leib, a 23-year-old tinsmith, marries Hava-Feighe Brener, 20. The record names his parents – which will reveal that he is Refael\'s brother.'),
@@ -183,7 +191,7 @@ window.EVENTS = [
  story:W('<p>ב-17 בנובמבר 1912 נפטר בבית החולים היהודי בוואסלוי איליה רבינוביץ׳, בן 67, אביהן של איטה ושל קלרה. הוא גר בכפר איבנשט, ונולד בכפר פונגשט הסמוך, בנם של נוסם וגולדה רבינוביץ׳. הוא כבר היה אלמן: מריאשה, אשתו, נפטרה בשנה שאחרי החתונה של קלרה. שנה אחר כך, כשאיטה נישאה בגאלאץ, היא כבר הייתה יתומה משני הוריה.</p>',
            '<p>On 17 November 1912 Ilie Rabinovici, 67, the father of Ita and Clara, died in the Jewish hospital in Vaslui. He lived in the village of Ivănești, and had been born in the nearby village of Pungești, the son of Nusem and Golda Rabinovici. He was already a widower: Mariasa, his wife, had died in the year after Clara\'s wedding. A year later, when Ita married in Galați, she had lost both her parents.</p>'),
  how:W('תעודת הפטירה המקורית (ואסלוי, רישום 226/1912), בפורטל הארכיון הלאומי של רומניה.','The original death record (Vaslui, act 226/1912), on the Romanian National Archives portal.'),
- people:['eliyahu','mariasa','ita','clara'], docs:['act1912_vaslui226']},
+ people:['eliyahu','mariasa','ita','clara','rahel'], docs:['act1912_vaslui226']},
 
 {id:'avraham_born', d:'1913-01-30', when:W('30 בינואר 1913','30 January 1913'), era:2, side:['y'], c:'sure',
  title:W('אברהם, אחיו של יעקב, נולד','Avraham, Yaakov\'s brother, is born'),

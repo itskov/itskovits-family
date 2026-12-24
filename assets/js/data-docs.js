@@ -607,14 +607,6 @@ g_tova_stone: {kind:'stone', date:'2004-07-06',
  why:{he:'המצבה מאשרת את תאריך הפטירה שבעץ המשפחה ואת שמות הוריה.', en:'The headstone confirms the date of death in the family tree and her parents\' names.'}},
 
 /* ───────── family trees on MyHeritage (secondary sources) ───────── */
-mh_israel_card: {kind:'tree', date:'2003',
- title:{he:'רשומה ב-MyHeritage: ישראל איצקוביץ׳, 1913–2003', en:'A MyHeritage record: Israel Itskovich, 1913–2003'},
- source:{he:'עץ משפחה של אדם אחר ב-MyHeritage („Belousov Web Site”)', en:'Someone else\'s family tree on MyHeritage ("Belousov Web Site")'},
- what:{he:'רשומה מעץ משפחה של מישהו אחר: „ישראל איצקוביץ׳ [Israel Itskovich]”, נולד ב-1913, נפטר ב-2003, עם תמונה. הפרטים המלאים (מקום לידה, הורים) מוסתרים מאחורי תשלום.',
-       en:'A record from someone else\'s family tree: "Israel Itskovich [ישראל איצקוביץ]", born 1913, died 2003, with a photograph. The full details (place of birth, parents) are hidden behind a paywall.'},
- why:{he:'„שטרול” הוא „ישראל” ביידיש. אדם בשם הזה, שנולד ב-1913, יכול בהחלט להיות חיים-שטרול, בנו של לייב. זה עדיין לא מוכח: צריך לראות ברשומה המלאה את שמות ההורים.',
-      en:'"Strul" is the Yiddish for "Yisrael". A man of this name born in 1913 may well be Haim-Strul, Leib\'s son. It is not proven yet: we need to see the parents\' names in the full record.'}},
-
 mh_tree: {kind:'tree', date:'',
  title:{he:'עץ המשפחה ב-MyHeritage – הדורות הוותיקים', en:'The family tree on MyHeritage – the older generations'},
  source:{he:'עץ המשפחה של המשפחה עצמה, ב-MyHeritage (נכתב לפני המחקר)', en:'The family\'s own tree on MyHeritage (written before this research)'},

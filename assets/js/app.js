@@ -215,7 +215,7 @@ function renderTimeline() {
 const TREE = {
   top: [['moise_brener', 'sura_malca'], ['iancu_itic', 'malca'], ['itic_segal', 'ita_segal'], ['avram_goldstein', 'rebeca'], ['eliyahu', 'mariasa']],
   mid: [{c:['fani', 'leib'], kids:['iancu_sulem', 'moise', 'haim_strul'], k:'kidsl', side:'l'},
-        {c:['golda_i', 'haim'], kids:['lea_brena', 'iancu_h', 'tereza'], k:'kidsh', side:'y'},
+        {c:['golda_i', 'haim'], kids:['lea_brena', 'iancu_h'], k:'kidsh', side:'y'},
         {c:['refael', 'rachel'], kids:['isac', 'avraham', 'pascu'], k:'kidsy', side:'y', down:'yaakov'},
         {c:['nahman', 'ita'], kids:['avram_g', 'mariesa', 'tony', 'avram_1919', 'yosef'], k:'kidsb', side:'b', down:'betty'},
         {c:['clara', 'meier_aizenfrati'], kids:['ana_aizenfrati'], k:'kidsc', side:'b'},
@@ -317,7 +317,7 @@ function renderTreeMobile() {
   h += g(t('mGrand'), fam(t('mOf')('refael'), mcouple('iancu_itic', 'malca')) + fam(t('mOf')('rachel'), mcouple('itic_segal', 'ita_segal')) +
          fam(t('mOf')('nahman'), mcouple('avram_goldstein', 'rebeca')) + fam(t('mOf')('ita'), mcouple('eliyahu', 'mariasa')));
   h += g(t('mLeib'), fam('', mcouple('leib', 'fani') + mkids(['iancu_sulem', 'moise', 'haim_strul'], 'kidsl')) + fam(t('mBrener'), mcouple('moise_brener', 'sura_malca')));
-  h += g(t('mHaim'), fam('', mcouple('haim', 'golda_i') + mkids(['lea_brena', 'iancu_h', 'tereza'], 'kidsh')));
+  h += g(t('mHaim'), fam('', mcouple('haim', 'golda_i') + mkids(['lea_brena', 'iancu_h'], 'kidsh')));
   h += g(t('mClara'), fam('', mcouple('clara', 'meier_aizenfrati') + mkids(['ana_aizenfrati'], 'kidsc')));
   h += g(t('mRahel'), fam('', mcouple('rahel', 'haim_lupu')));
   $('#tree-mobile').innerHTML = h;

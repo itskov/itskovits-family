@@ -111,6 +111,7 @@ eliyahu: {g:'m', side:'b', gen:1,
  facts:[
   {he:'אביה של איטה', en:'Father of Ita', c:'sure', d:['z_m1913_bride','i_ita_stone']},
   {he:'נולד בערך ב-1845 בפונגשט, מחוז ואסלוי, בנם של נוסם וגולדה רבינוביץ׳', en:'Born about 1845 in Pungești, Vaslui county, the son of Nusem and Golda Rabinovici', c:'sure', d:['act1912_vaslui226']},
+  {he:'ביוני 1907 מופיע „איליה רבינוביץ׳ מאיבנשט” ברשימת התורמים לבניית בית החולים הכפרי בפונגשט, כפר הולדתו: 4 ליי (העיתון הרשמי „מוניטורול אופיצ׳אל”, 10 ביוני 1907)', en:'In June 1907 "Ilie Rabinovici of Ivănești" is listed among the donors to the building of the rural hospital in Pungești, the village where he was born: 4 lei (the official gazette, Monitorul Oficial, 10 June 1907)', c:'likely', d:[]},
   {he:'בספטמבר 1911 עוד היה בחיים: סוחר באיבנשט (תעודת הנישואים של בתו קלרה)', en:'Still alive in September 1911: a merchant in Ivănești (his daughter Clara\'s marriage record)', c:'sure', d:['act1911_bacau120']},
   {he:'נפטר ב-17 בנובמבר 1912 בבית החולים היהודי בוואסלוי, בן 67, אלמן, תושב איבנשט', en:'Died on 17 November 1912 in the Jewish hospital in Vaslui, aged 67, a widower, living in Ivănești', c:'sure', d:['act1912_vaslui226']},
   {he:'אביה גם של קלרה, שנישאה ב-1911', en:'Also the father of Clara, who married in 1911', c:'sure', d:['act1911_bacau120']},

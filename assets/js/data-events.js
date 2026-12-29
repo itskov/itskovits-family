@@ -370,6 +370,15 @@ window.EVENTS = [
  how:W('הערה בשולי תעודת הלידה של טוני (רישום נישואים 240/1943).','The note in the margin of Tony\'s birth record (marriage act 240/1943).'),
  people:['tony'], docs:['z_tony_margin','act1917_182']},
 
+{id:'leib_family_1945', d:'1945-06-30', when:W('1945','1945'), era:3, side:['l'], c:'sure',
+ title:W('משפחתו של לייב בגאלאץ, אחרי המלחמה','Leib\'s family in Galați, after the war'),
+ short:W('שאלון מ-1945 מראה את פאני, אשתו של לייב, עם בנה חיים-שטרול, ואת משה עם אשתו בטי.','A questionnaire of 1945 shows Fani, Leib\'s wife, with her son Haim-Strul, and Moise with his wife Bety.'),
+ story:W('<p>ב-1945 מילאו משפחות יהודיות ברומניה שאלון של הקונגרס היהודי העולמי על מה שעבר עליהן במלחמה. שתי משפחות בגאלאץ הן שלנו.</p><p>חיים-שטרול, פחח רווק, גר עם אמו פאני, עקרת בית. אחיו משה, ספר, נשוי לבטי, ילידת 1916. לייב אינו רשום איתם. ייתכן שכבר לא היה בחיים, אבל אין לכך הוכחה.</p>',
+           '<p>In 1945 Jewish families in Romania filled in a World Jewish Congress questionnaire about what they had been through in the war. Two of the families in Galați are ours.</p><p>Haim-Strul, an unmarried tinsmith, was living with his mother Fani, a housewife. His brother Moise, a barber, was married to Bety, born in 1916. Leib is not listed with them. He may no longer have been alive, but there is no proof of that.</p>'),
+ how:W('מפתח השמות של מוזיאון השואה בוושינגטון, חבילות 13637 ו-14467. את השאלונים עצמם עוד לא ראינו. תאריכי הלידה שונים בימים אחדים מאלה שבתעודות הלידה; המקצועות, העיר ושמות בני המשפחה מתאימים.','The name index of the US Holocaust Memorial Museum, packets 13637 and 14467. We have not yet seen the forms themselves. The birth dates differ by a few days from the birth records; the trades, the town and the relatives\' names fit.'),
+ people:['fani','haim_strul','moise'], docs:[],
+ links:[wiki('הרשומה של משה במוזיאון','https://www.ushmm.org/online/hsv/person_view.php?PersonId=8190136','Moise\'s record at the museum','https://www.ushmm.org/online/hsv/person_view.php?PersonId=8190136')]},
+
 /* ═══ 4. Refugees in Austria ═══ */
 {id:'austria', d:'1947-08-01', when:W('אוגוסט 1947','August 1947'), era:4, side:['y','b'], c:'sure',
  title:W('המשפחה מגיעה לאוסטריה','The family reaches Austria'),

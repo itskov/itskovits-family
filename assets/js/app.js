@@ -1,7 +1,7 @@
 /* The Itskovits Family Genealogy – app */
 (function () {
 'use strict';
-const D = window.DOCS, P = window.PEOPLE, E = window.EVENTS, ERAS = window.ERAS, SZ = window.IMG_SIZES || {};
+const D = window.DOCS, P = window.PEOPLE, E = window.EVENTS, ERAS = window.ERAS, SZ = window.IMG_SIZES || {}, TR = window.TR || {}, TRN = window.TR_NOTES || {};
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -25,7 +25,8 @@ he: {
  close:'סגירה', prevDoc:'הקודם', nextDoc:'הבא', fit:'התאמה למסך', zoomIn:'הגדלה', zoomOut:'הקטנה',
  storyH:'הסיפור', howH:'איך אנחנו יודעים?', peopleH:'מי מופיע בסיפור', docsH:'המסמכים', docsLead:'לחצו על תמונת המסמך כדי להגדיל אותה ולקרוא אותה מקרוב.',
  photosH:'כך נראה המקום', photosLead:'תמונות מארכיון יד ושם. בני המשפחה שלנו אינם מופיעים בהן.', linksH:'לקריאה נוספת',
- what:'מה רואים במסמך', why:'למה זה חשוב', factsH:'מה אנחנו יודעים', familyH:'המשפחה', eventsH:'אירועים בחייו', eventsHf:'אירועים בחייה',
+ what:'מה רואים במסמך', why:'למה זה חשוב', trH:'תעתוק מלא ותרגום', trHo:'תעתוק מלא', trOrig:'הנוסח המקורי', trTrans:'תרגום לעברית', trLang:{ro:'רומנית', he:'עברית', en:'אנגלית', ru:'רוסית', de:'גרמנית'},
+ trNote:'(?) – קריאה לא ודאית; […] – לא קריא, חתוך או הושמט; המילים שבסוגריים מרובעים הן שלנו. במסמכים שבכתב יד פתחנו קיצורים והשלמנו סימנים חסרים באותיות; השמות והרחובות נשארו כפי שנכתבו.', factsH:'מה אנחנו יודעים', familyH:'המשפחה', eventsH:'אירועים בחייו', eventsHf:'אירועים בחייה',
  parents:'הורים', spouseM:'אשתו', spouseF:'בעלה', children:'ילדים', siblings:'אחים ואחיות', alsoH:'השם במסמכים',
  prevEv:'האירוע הקודם', nextEv:'האירוע הבא', ofN:(i, n) => 'מסמך ' + i + ' מתוך ' + n, photoOf:(i, n) => 'תמונה ' + i + ' מתוך ' + n,
  side:{y:'המשפחה של יעקב', b:'המשפחה של בטי', l:'משפחת לייב'},
@@ -36,7 +37,7 @@ he: {
  married:'נישאו', marriage:'החתונה', photoUnsure:'התמונה כנראה שלו – לא מוכח', memoir:'מתוך הזיכרונות',
  mFocus:'יעקב ובטי', mYParents:'ההורים של יעקב', mBParents:'ההורים של בטי', mGrand:'הסבים והסבתות',
  mOf:id => 'ההורים של ' + (P[id] ? P[id].name.he.split(' (')[0].split(' ')[0] : ''), mLeib:'משפחת לייב – אחיו של רפאל', mBrener:'ההורים של פאני',
- footSources:'המקורות: ארכיון המדינה של רומניה – סניף גאלאץ (תעודות לידה, נישואים ופטירה, 1889–1917); ארכיון ארולסן (כרטיסי פליטים, 1947–1949); יד ושם; רשימת העולים של האונייה „עצמאות” (1949); מצבות; עץ המשפחה ב-MyHeritage; וזיכרונותיו של נחום איצקוביץ, „אלה הם חיי” (2019).',
+ footSources:'המקורות: ארכיון המדינה של רומניה – סניף גאלאץ (תעודות לידה, נישואים ופטירה, 1889–1917); הספרייה המחוזית „V.A. Urechia”, גאלאץ (רשימת הבוחרים 1919, מדריך העיר 1936–1938); העיתונות הרומנית, דרך Arcanum; ארכיון ארולסן (כרטיסי פליטים, 1947–1949); יד ושם; רשימת העולים של האונייה „עצמאות” (1949); מצבות; עץ המשפחה ב-MyHeritage; וזיכרונותיו של נחום איצקוביץ, „אלה הם חיי” (2019).',
  footPhotos:'תמונות מחנה בית ביאליק: באדיבות ארכיון התצלומים של יד ושם (אוסף בורוביץ). תמונתו של אברהם: יד ושם. התמונה של ישראל (שטרול): עץ משפחה ב-MyHeritage.',
  footNote:'המחקר נערך ב-2026. מצאתם טעות, או שיש לכם תמונה, מסמך או זיכרון? ספרו על כך למי ששלח לכם את הדף – נשמח מאוד לשמוע.',
  textSize:'גודל הטקסט', textSmaller:'הקטנת הטקסט', textLarger:'הגדלת הטקסט', print:'הדפסה',
@@ -60,7 +61,8 @@ en: {
  close:'Close', prevDoc:'Previous', nextDoc:'Next', fit:'Fit to screen', zoomIn:'Zoom in', zoomOut:'Zoom out',
  storyH:'The story', howH:'How do we know?', peopleH:'Who is in this story', docsH:'The documents', docsLead:'Click a document\'s picture to enlarge it and read it closely.',
  photosH:'What the place looked like', photosLead:'Photographs from the Yad Vashem archive. Our family does not appear in them.', linksH:'Further reading',
- what:'What you see in it', why:'Why it matters', factsH:'What we know', familyH:'Family', eventsH:'Events in his life', eventsHf:'Events in her life',
+ what:'What you see in it', why:'Why it matters', trH:'Full transcription and translation', trHo:'Full transcription', trOrig:'The original text', trTrans:'English translation', trLang:{ro:'Romanian', he:'Hebrew', en:'English', ru:'Russian', de:'German'},
+ trNote:'(?) = uncertain reading; […] = illegible, cut off or left out; words in [square brackets] are ours. In handwritten records we opened abbreviations and supplied missing accents; names and streets are left as written.', factsH:'What we know', familyH:'Family', eventsH:'Events in his life', eventsHf:'Events in her life',
  parents:'Parents', spouseM:'Wife', spouseF:'Husband', children:'Children', siblings:'Brothers and sisters', alsoH:'Name in the records',
  prevEv:'Previous event', nextEv:'Next event', ofN:(i, n) => 'Document ' + i + ' of ' + n, photoOf:(i, n) => 'Photograph ' + i + ' of ' + n,
  side:{y:'Yaakov\'s family', b:'Betty\'s family', l:'Leib\'s family'},
@@ -71,7 +73,7 @@ en: {
  married:'married', marriage:'The wedding', photoUnsure:'Probably his photo – not proven', memoir:'From the memoir',
  mFocus:'Yaakov and Betty', mYParents:'Yaakov\'s parents', mBParents:'Betty\'s parents', mGrand:'The grandparents',
  mOf:id => (P[id] ? P[id].name.en.split(' (')[0].split(' ')[0] : '') + '\'s parents', mLeib:'Leib\'s family – Refael\'s brother', mBrener:'Fani\'s parents',
- footSources:'Sources: the Romanian National Archives, Galați branch (birth, marriage and death records, 1889–1917); the Arolsen Archives (refugee cards, 1947–1949); Yad Vashem; the arrival list of the ship "Atzmaut" (1949); headstones; the family tree on MyHeritage; and Nahum Itskovits\'s memoir, "Ele Hem Hayai" (2019).',
+ footSources:'Sources: the Romanian National Archives, Galați branch (birth, marriage and death records, 1889–1917); the "V.A. Urechia" county library, Galați (voters\' list 1919, city directory 1936–1938); the Romanian press, via Arcanum; the Arolsen Archives (refugee cards, 1947–1949); Yad Vashem; the arrival list of the ship "Atzmaut" (1949); headstones; the family tree on MyHeritage; and Nahum Itskovits\'s memoir, "Ele Hem Hayai" (2019).',
  footPhotos:'Photographs of the Beth Bialik camp: courtesy of the Yad Vashem Photo Archive (Borowicz Collection). Avraham\'s photograph: Yad Vashem. The photograph of Israel (Strul): a family tree on MyHeritage.',
  footNote:'Research carried out in 2026. Found a mistake, or have a photo, a document or a memory? Please tell whoever sent you this page – we would love to hear.',
  textSize:'Text size', textSmaller:'Smaller text', textLarger:'Larger text', print:'Print',
@@ -450,13 +452,29 @@ function renderModal(m) {
   if (m.k === 'e') renderEvent(m.id); else renderPerson(m.id);
   $('.modal-box').scrollTop = 0;
 }
+/* the transcription of a document: the original, and its translation into the language of the page */
+function trText(s, orig) {
+  if (orig && lang === 'he') s = s.replace(/\[([^\]]+)\]/g, (m, x) => TRN[x] ? '[' + TRN[x] + ']' : m);
+  return s.split('\n').map(p => '<p>' + esc(p).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[[^\]]*\]/g, m => '<i class="ed"><bdi>' + m + '</bdi></i>') + '</p>').join('');
+}
+function trBody(id) {
+  const r = TR[id], tr = r.l !== lang ? r[lang] : '';
+  const block = (label, text, l, orig) => '<div class="tr-b"><span class="tr-l">' + esc(label) + '</span><div class="tr-t' + (text.length / text.split('\n').length < 60 ? ' tight' : '') + '" lang="' + l + '" dir="' + (l === 'he' ? 'rtl' : 'ltr') + '">' + trText(text, orig) + '</div></div>';
+  return '<div class="tr-cols' + (tr ? '' : ' one') + '">' + block(t('trOrig') + ' – ' + t('trLang')[r.l], r.o, r.l, true) + (tr ? block(t('trTrans'), tr, lang) : '') + '</div>' +
+    (r.n ? '<p class="tr-n">' + esc(L(r.n)) + '</p>' : '') + (/\(\?\)|\[/.test(r.o + tr) ? '<p class="tr-n">' + esc(t('trNote')) + '</p>' : '');
+}
+const trHead = id => t(TR[id].l !== lang ? 'trH' : 'trHo');
+function trDetails(id) {
+  const r = TR[id]; if (!r) return '';
+  return '<details class="tr"' + (r.op || r.o.length < 700 ? ' open' : '') + '><summary>' + ICON.book + '<span>' + esc(trHead(id)) + '</span></summary>' + trBody(id) + '</details>';
+}
 function docCard(id, i) {
   const d = D[id]; const wide = SZ[id] && SZ[id][0] > SZ[id][1] * 1.15;
   return '<article class="doc' + (wide ? ' wide' : '') + '">' +
     '<button type="button" class="doc-thumb" data-view-doc="' + i + '" aria-label="' + esc(t('zoomHint') + ': ' + L(d.title)) + '"><img src="' + docImg(id, true) + '" alt="" loading="lazy"><span class="zoom-hint">' + ICON.zoom + esc(t('zoomHint')) + '</span></button>' +
     '<div><h4>' + esc(L(d.title)) + '</h4><p class="src">' + esc(L(d.source)) + '</p>' +
     '<span class="lbl">' + esc(t('what')) + '</span><p class="txt">' + L(d.what) + '</p>' +
-    '<span class="lbl">' + esc(t('why')) + '</span><p class="txt">' + L(d.why) + '</p></div></article>';
+    '<span class="lbl">' + esc(t('why')) + '</span><p class="txt">' + L(d.why) + '</p></div>' + trDetails(id) + '</article>';
 }
 function personBtn(id, sub) {
   return '<button type="button" class="pbtn" data-open="p:' + id + '">' + avatar(id) + '<span class="pb-t">' + esc(L(P[id].name)) +
@@ -536,14 +554,15 @@ function showViewerItem() {
     const d = D[it.id]; src = docImg(it.id, false);
     const sz = SZ[it.id] || [1000, 1400]; V.w = sz[0]; V.h = sz[1];
     html = '<p class="viewer-count">' + esc(t('ofN')(i + 1, viewerList.length)) + '</p><h2 id="viewer-title">' + esc(L(d.title)) + '</h2><p class="src">' + esc(L(d.source)) + '</p>' +
-      '<span class="lbl">' + esc(t('what')) + '</span><p>' + L(d.what) + '</p><span class="lbl">' + esc(t('why')) + '</span><p>' + L(d.why) + '</p>';
+      '<span class="lbl">' + esc(t('what')) + '</span><p>' + L(d.what) + '</p><span class="lbl">' + esc(t('why')) + '</span><p>' + L(d.why) + '</p>' +
+      (TR[it.id] ? '<section class="tr"><h3>' + esc(trHead(it.id)) + '</h3>' + trBody(it.id) + '</section>' : '');
     img.removeAttribute('referrerpolicy');
   } else {
     src = it.ph.img; V.w = 0; V.h = 0;
     html = '<p class="viewer-count">' + esc(t('photoOf')(i + 1, viewerList.length)) + '</p><h2 id="viewer-title">' + esc(L(it.ph.cap)) + '</h2><p class="src"><a href="' + L(it.ph.page) + '" target="_blank" rel="noopener">' + esc(L(it.ph.credit)) + '</a></p>';
     img.setAttribute('referrerpolicy', 'no-referrer');
   }
-  info.innerHTML = html;
+  info.innerHTML = html; info.scrollTop = 0;
   $('[data-vnav="prev"]').disabled = i === 0;
   $('[data-vnav="next"]').disabled = i === viewerList.length - 1;
   img.style.opacity = '0';

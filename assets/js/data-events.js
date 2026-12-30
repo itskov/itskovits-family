@@ -490,6 +490,14 @@ window.EVENTS = [
  how:W('המצבה, ורישום הקבורה של חברה קדישא ראשון לציון (במאגר GRAVEZ): גוש 1, חלקה 1, שורה 8, קבר 35.','The headstone, and the burial record of the Rishon LeZion burial society (in the GRAVEZ database): block 1, plot 1, row 8, grave 35.'),
  people:['ita'], docs:['i_ita_stone']},
 
+{id:'haim_golda_died', d:'1956-11-25', when:W('1956 ו-1962','1956 and 1962'), era:5, side:['y'], c:'sure',
+ title:W('חיים, אחיו של רפאל, וגולדה אשתו נפטרים בבאר שבע','Haim, Refael\'s brother, and his wife Golda die in Be\'er Sheva'),
+ short:W('חיים נפטר בבאר שבע ב-25 בנובמבר 1956, וגולדה ב-27 ביוני 1962.','Haim dies in Be\'er Sheva on 25 November 1956, and Golda on 27 June 1962.'),
+ story:W('<p>עד סוף 2026 לא ידענו מה עלה בגורלם של חיים, אחיו של רפאל, ושל אשתו גולדה אחרי 1942, כשגרו בטקוץ׳. התשובה נמצאה בעיתון הרשמי של מדינת ישראל: שתי הודעות ירושה, מ-1963 ומ-1964, מספרות שהם חיו בבאר שבע. חיים נפטר שם בכ״א בכסלו תשי״ז – 25 בנובמבר 1956 – וגולדה בכ״ה בסיון תשכ״ב, 27 ביוני 1962.</p><p>כלומר, לפחות שניים מבניהם של יאנקו ומלכה, רפאל וחיים, הגיעו לישראל. ההודעה מ-1963 נותנת גם את שם אביה של גולדה: ראובן.</p>',
+           '<p>Until the end of 2026 we did not know what became of Haim, Refael\'s brother, and his wife Golda after 1942, when they lived in Tecuci. The answer was in the official gazette of the State of Israel: two inheritance notices, from 1963 and 1964, show that they lived in Be\'er Sheva. Haim died there on 21 Kislev 5717 – 25 November 1956 – and Golda on 25 Sivan 5722, 27 June 1962.</p><p>So at least two of Iancu and Malca\'s sons, Refael and Haim, reached Israel. The 1963 notice also gives the name of Golda\'s father: Reuven.</p>'),
+ how:W('שתי הודעות ב„ילקוט הפרסומים”. שם האב (יעקב), שם האישה (גולדה) ושם הבת (לאה שוסטר ברנה) תואמים את מפקד 1942 ואת הרישום של לאה ברנה בארה״ב. השנה 1961 שבהודעה מ-1963 היא טעות דפוס: התאריך העברי וההודעה מ-1964 נותנים 1956.','Two notices in the official gazette. The father\'s name (Yaakov), the wife\'s (Golda) and the daughter\'s (Lea Schuster Brena) match the 1942 census and Lea Brena\'s US record. The year 1961 in the 1963 notice is a misprint: the Hebrew date and the 1964 notice give 1956.'),
+ people:['haim','golda_i','lea_brena'], docs:['yp1964_haim','yp1963_haim']},
+
 {id:'yaakov_died', d:'1966-09-28', when:W('28 בספטמבר 1966','28 September 1966'), era:5, side:['y'], c:'sure', star:true,
  title:W('יעקב נפטר','Yaakov dies'),
  short:W('בערב סוכות תשכ״ז נפטר יעקב מהתקף לב, בן 54. הוא נקבר בבאר יעקב.','On the eve of Sukkot 5727 Yaakov dies of a heart attack, aged 54. He is buried in Be\'er Ya\'akov.'),

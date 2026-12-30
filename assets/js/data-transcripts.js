@@ -1259,6 +1259,25 @@ share in the mourning of the head of the authority
 on the death of his grandfather
 **Refael Itskovich, of blessed memory**`};
 
+/* ───────── Haim and Golda ───────── */
+T.yp1964_haim = {l:'he',
+o:`תיק ירושות 375/63
+בענין ירושת המנוחה **גולדה איצקוביץ** מבאר־שבע, שנפטרה בבאר־שבע ביום כ״ה בסיון תשכ״ב (**27 ביוני 1962**), והמבקשות צביה ווסרמן מכפר סבא ולאה שוסטר מבאר־שבע.
+תיק ירושות 377/63
+בענין ירושת המנוח **חיים איצקוביץ** מבאר־שבע, שנפטר בבאר־שבע ביום כ״א בכסלו תשי״ז (**25 בנובמבר 1956**), והמבקשות צביה ווסרמן מכפר־סבא ולאה שוסטר מבאר־שבע.
+ילקוט הפרסומים 1062, כ״ד בטבת תשכ״ד, 9.1.1964 · 592`,
+en:`Inheritance file 375/63
+In the matter of the inheritance of the late **Golda Itskovich** of Be'er Sheva, who died in Be'er Sheva on 25 Sivan 5722 (**27 June 1962**); the applicants are Zvia Wasserman of Kfar Saba and Lea Schuster of Be'er Sheva.
+Inheritance file 377/63
+In the matter of the inheritance of the late **Haim Itskovich** of Be'er Sheva, who died in Be'er Sheva on 21 Kislev 5717 (**25 November 1956**); the applicants are Zvia Wasserman of Kfar Saba and Lea Schuster of Be'er Sheva.
+Yalkut HaPirsumim 1062, 24 Tevet 5724, 9.1.1964 · 592`};
+T.yp1963_haim = {l:'he',
+o:`תיק 483/תשכ״ג
+בענין ירושת המנוחים **חיים בן יעקב איצקוביץ וגולדה בת ראובן איצקוביץ**, שנפטרו ביום כ״א בכסלו תשי״ז (25 בנובמבר 1961) וביום כ״ה בסיון תשכ״ב (27 ביוני 1962).`,
+en:`File 483/5723
+In the matter of the inheritance of the late **Haim son of Yaakov Itskovich and Golda daughter of Reuven Itskovich**, who died on 21 Kislev 5717 (25 November 1961) and on 25 Sivan 5722 (27 June 1962).`,
+n:{he:'1961 היא טעות דפוס: כ״א בכסלו תשי״ז הוא 25 בנובמבר 1956.', en:'1961 is a misprint: 21 Kislev 5717 is 25 November 1956.'}};
+
 /* ───────── Avraham ───────── */
 T.yv_avraham_pot = {l:'ru',
 o:`ЯД ВАШЕМ. НАЦИОНАЛЬНЫЙ ИНСТИТУТ ХОЛОКАУСТА И ГЕРОИЗМА, ИЕРУСАЛИМ, ИЗРАИЛЬ. **ДАФ-ЭД · דף-עד · ЛИСТ СВИДЕТЕЛЬСКИХ ПОКАЗАНИЙ**. 2017673

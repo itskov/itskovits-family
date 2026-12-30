@@ -569,10 +569,10 @@ z_nahman_signatures: {kind:'zoom', date:'1913',
  why:{he:'זו אותה יד – אותו נחמן גולדשטיין. כך אנחנו יודעים שהתאומים של 1914 היו אחיה של בטי, ולא ילדים של משפחה אחרת בעלת שם דומה.', en:'It is the same hand – the same Nahman Goldstein. That is how we know the 1914 twins were Betty\'s siblings, and not the children of another family with a similar name.'}},
 
 yv_roza_card: {kind:'list', date:'1942',
- title:{he:'כרטיס הפינוי של רוזה איצקוביץ׳ ובנה לב, 1942', en:'Evacuation card of Roza Itskovich and her son Lev, 1942'},
+ title:{he:'כרטיס הפינוי של רוזה איצקוביץ׳, 1942', en:'Evacuation card of Roza Itskovich, 1942'},
  source:{he:'יד ושם, מאגר השמות (רשומה 11278761) – כרטיסי הלשכה הסובייטית לרישום מפונים', en:'Yad Vashem, names database (record 11278761) – cards of the Soviet bureau for the registration of evacuees'},
- what:{he:'איצקוביץ׳ רוזה יוסיפובנה, ראש המשפחה, ילידת 1921, מורה, יהודייה; לפני הפינוי גרה בבנדרי (הרפובליקה הסובייטית של מולדובה) ועבדה בבית ספר. ברשימת הילדים: לב אברמוביץ׳ איצקוביץ׳, בנה, נולד ב-1941.', en:'Itskovich Roza Iosifovna, head of the family, born 1921, a teacher, Jewish; before the evacuation she lived in Bendery (Moldavian SSR) and worked at a school. In the list of children: Lev Abramovich Itskovich, her son, born 1941.'},
- why:{he:'הכרטיס מגלה שלאברהם ולרוזה נולד בן, לב – „בן אברהם” – ושרוזה, ראש המשפחה, פונתה איתו מזרחה בזמן שאברהם היה בצבא.', en:'The card reveals that Avraham and Roza had a son, Lev – "son of Abram" – and that Roza, head of the family, was evacuated east with him while Avraham was in the army.'}},
+ what:{he:'איצקוביץ׳ רוזה יוסיפובנה, ראש המשפחה, ילידת 1921, מורה, יהודייה; לפני הפינוי גרה בבנדרי (הרפובליקה הסובייטית של מולדובה) ועבדה בבית ספר. בגב הכרטיס רשום בנה (לא מוצג כאן, כי ייתכן שהוא חי).', en:'Itskovich Roza Iosifovna, head of the family, born 1921, a teacher, Jewish; before the evacuation she lived in Bendery (Moldavian SSR) and worked at a school. The back of the card lists her son (not shown here, as he may be living).'},
+ why:{he:'הכרטיס מגלה שלאברהם ולרוזה נולד בן, ושרוזה, ראש המשפחה, פונתה איתו מזרחה בזמן שאברהם היה בצבא.', en:'The card reveals that Avraham and Roza had a son, and that Roza, head of the family, was evacuated east with him while Avraham was in the army.'}},
 
 ru_chirchik: {kind:'military', date:'1942',
  title:{he:'רשימת לשכת הגיוס בצ׳ירצ׳יק: „אבד הקשר” – אברהם, שורה 2', en:'Chirchik enlistment office list: "contact lost" – Avraham, row 2'},

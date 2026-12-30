@@ -40,7 +40,6 @@ window.TR_NOTES = {
  "Row | name | occupation | age | street | house no. | certificate": "שורה | שם | מקצוע | גיל | רחוב | מס׳ בית | תעודה",
  "The act continues on the next page, which we do not have.": "התעודה נמשכת בעמוד הבא, שאינו בידינו.",
  "Round stamp:": "חותמת עגולה:",
- "Two more lines: their two children; left out of the transcription": "עוד שתי שורות: שני ילדיהם; הושמטו מהתעתוק",
  "Red stamp:": "חותמת אדומה:",
  "Stamp:": "חותמת:",
  "in pencil:": "בעיפרון:",
@@ -987,14 +986,16 @@ he:`משרד הפנים · הארכיון הלאומי · שירות מחוז ו
 T.a_family_front = {l:'en',
 o:`**ITZKOWITS JANCU 3-11-11**
 **BETTY 26-10-15**
-[Two more lines: their two children; left out of the transcription]
+NACHMAN 10-11-40
+RACHEL 2-5-46
 1,043.195/4 ROUM./J.
 [Red stamp:] IRO AUSTRIA. ASSISTANCE DISCONTINUED [initials]. Date 7.8.49(?). REASON **ISRAEL**
 REG. 28-8-49. EL. 30-8-49
 **CAMP BETH BIALIK**`,
 he:`**איצקוביץ יאנקו 3-11-11**
 **בטי 26-10-15**
-[עוד שתי שורות: שני ילדיהם; הושמטו מהתעתוק]
+נחמן 10-11-40
+רחל 2-5-46
 1,043.195/4 רומ׳/יהו׳
 [חותמת אדומה:] IRO אוסטריה. הסיוע הופסק [ראשי תיבות]. תאריך 7.8.49(?). הסיבה: **ישראל**
 נרשמו 28-8-49. זכאים 30-8-49
@@ -1124,16 +1125,18 @@ T.a_jankiel_b = {l:'en', o:`[Stamp:] SEP 24 1954`, he:`[חותמת:] 24 בספט
 T.i_atzmaut = {l:'he',
 o:`עולים שהגיעו באניה „עצמאות”
 7.9.49
-[הטורים: מספר סדורי | המשפחה | השם | האב–האם | הגיל | ארץ המוצא | לאן נשלח | מספר ת. עולה / ק. חולים]
+מספר סדורי | המשפחה | השם | האב–האם | הגיל | ארץ המוצא | להן [לאן] נשלח | מספר ת. עולה / ק. חולים
 **6 | איצקוביץ | יעקב | רפאל–רחל | 1911 | רומניה | | 48993 | 80567**
 **7 | | בטי | | 1913**
-[שורות 8–9: שני ילדיהם; הושמטו מהתעתוק]`,
+8 | | נחמן | | 1940
+9 | | רחל | | 1943`,
 en:`Immigrants who arrived on the ship "Atzmaut"
 7.9.49
-[The columns: serial number | family name | first name | father–mother | age (year of birth) | country of origin | sent to | number of the immigrant's certificate / health fund]
+serial number | family name | first name | father–mother | age [year of birth] | country of origin | sent to | number of the immigrant's certificate / health fund
 **6 | Itskovich | Yaakov | Refael–Rachel | 1911 | Romania | | 48993 | 80567**
 **7 | | Betty | | 1913**
-[Rows 8–9: their two children; left out of the transcription]`};
+8 | | Nachman | | 1940
+9 | | Rachel | | 1943`};
 T.i_yaakov_stone = {l:'he',
 o:`[פ״נ]
 בעלי אבינו חמי וסבי

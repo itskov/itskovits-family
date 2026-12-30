@@ -427,6 +427,26 @@ he:`[בשוליים:] 1543. **יאנקו איצקוביץ׳**
 [בתחתית הדף, ביד אחרת:] מת מ**שחפת הריאות**. ד״ר גאלין(?)`,
 n:{he:'„două spre ḑece ḑiua” פירושו „שתים עשרה ביום”. בגרסה קודמת של הדף כתבנו בטעות „שתיים לפנות בוקר”.', en:'"două spre ḑece ḑiua" means "twelve in the daytime". An earlier version of this page wrongly said "two in the morning".'}};
 
+T.act1896_904 = {l:'ro',
+o:`[Margin:] 904. **Isac Ițcovici**
+Registru Stărei Civile pentru Morți
+Din anul Una mie opt sute noue ḑeci și șase luna Iulie în Una ora nouă și jumătate dimineața, act de moartea D-lui **Isac Ițcovici** de religie mosaică de 80 optḑeci ani de profesie Casap, **căsătorit cu D-na Ghitla**, au murit ieri la ora Unspreḑece dimineața în casa din strada Râpii(?) N° fără, quartalul al doilea.
+Marturi au fost D-l Moisi Buruhovici de religie mosaică de 56 ani de profesie Birjar domiciliat strada Israilită N° 8(?) quartalul al patrulea, și D-l Mihel Hehteru de religie mosaică de 73 ani de profesie Cismar domiciliat strada piața cerealilor quartalul al patrulea, carii au subsemnat presentul act după ce li s'au cetitu și după ce am Constatat moartea noi însine Costin Vârlan oficierul stării Civile a Comunii Galaț însoțit de Domnu medicul Verificator morților care au constatat cazul morții, marturii au pusu degitile nu știu carte.
+Marturu I: Moisi Buruhovici — II: Mihel Hehteru. Oficier: C. Vârlan
+[Bottom of the page, another hand:] A murit d'Atheromatosa(?) arter. Dr. [signature]`,
+en:`[Margin:] 904. **Isac Ițcovici**
+Civil-status register for deaths
+Of the year one thousand eight hundred ninety-six, the month July, on the first, at half past nine in the morning, act of the death of Mr. **Isac Ițcovici**, of the Mosaic religion, aged eighty, butcher, **married to Mrs. Ghitla**; he died yesterday at eleven o'clock in the morning in the house in Râpii(?) street, no number, second quarter.
+The witnesses were Mr. Moisi Buruhovici, of the Mosaic religion, aged 56, coachman, living in Israilită street no. 8(?), fourth quarter, and Mr. Mihel Hehteru, of the Mosaic religion, aged 73, bootmaker, living in Piața Cerealilor street, fourth quarter, who signed this act after it was read to them and after we ourselves, Costin Vârlan, civil-status officer of the commune of Galați, ascertained the death, accompanied by the physician who verifies deaths, who established the case; the witnesses put their fingers, not knowing how to write.
+Witness I: Moisi Buruhovici — II: Mihel Hehteru [their marks]. Officer: C. Vârlan
+[Bottom of the page, another hand:] Died of atheromatosis(?) of the arter[ies]. Dr. [signature]`,
+he:`[בשוליים:] 904. **איסאק איצקוביץ׳**
+ספר המרשם האזרחי לפטירות
+בשנת אלף שמונה מאות תשעים ושש, בחודש יולי, באחד בו, בשעה תשע וחצי בבוקר, תעודת פטירתו של מר **איסאק איצקוביץ׳**, בן דת משה, בן שמונים, קצב, **נשוי לגברת גיטלה**; הוא מת אתמול בשעה אחת עשרה בבוקר בבית ברחוב רפיי(?), ללא מספר, הרובע השני.
+העדים היו מר משה בורוכוביץ׳, בן דת משה, בן 56, עגלון, המתגורר ברחוב ישראליטה מס׳ 8(?), הרובע הרביעי, ומר מיכל הכטר, בן דת משה, בן 73, סנדלר, המתגורר ברחוב פיאצה צ׳ריאלילור, הרובע הרביעי, שחתמו על תעודה זו אחרי שנקראה באוזניהם ואחרי שקבענו את המוות אנו עצמנו, קוסטין וירלן, פקיד המרשם האזרחי של גאלאץ, בליווי הרופא מאמת הפטירות, שאישר את מקרה המוות; העדים הטביעו את אצבעותיהם, כי אינם יודעים קרוא וכתוב.
+עד א׳: משה בורוכוביץ׳ — ב׳: מיכל הכטר [סימניהם]. הפקיד: ק. וירלן
+[בתחתית הדף, ביד אחרת:] מת מטרשת(?) העורקים. ד״ר [חתימה]`};
+
 /* ───────── Leib, Fani and their sons ───────── */
 T.act1889_938 = {l:'ro',
 o:`[Margin:] 938. **Hava Feighe Moise Brener**
